@@ -17,6 +17,8 @@ from photo_infer import PhotoPainter
 from hd_infer import HDPainter,prepare_hd,compose_hd
 from plan_infer import PlanPainter
 from world_infer import WorldPainter
+from joint_infer import JointPainter
+from split_infer import SplitPainter
 
 app=Flask(__name__,static_folder='web',static_url_path='/ui')
 app.config['MAX_CONTENT_LENGTH']=12*1024*1024
@@ -31,6 +33,8 @@ photo_model=None
 hd_model=None
 plan_model=None
 world_model=None
+joint_model=None
+split_model=None
 adapted_model=None
 hd_examples={'hfur_0589':'窗边','hfur_0811':'幼猫','hfur_0939':'黑猫','hfur_0857':'猫咪'}
 photos={'pchelsea':'猫咪','pcoffee':'咖啡','pbrick':'砖墙','pgrass':'草地','pgravel':'砂石'}
@@ -75,7 +79,7 @@ def png(key):
 
 @app.post('/predict')
 def predict():
-    global model,color_model,photo_model,hd_model,plan_model,adapted_model,world_model
+    global model,color_model,photo_model,hd_model,plan_model,adapted_model,world_model,joint_model,split_model
     if request.mimetype not in ['image/png','image/jpeg','image/webp']:
         return jsonify(error='请上传 PNG、JPEG 或 WebP 图片'),415
     try:
@@ -89,7 +93,13 @@ def predict():
             if mode=='photo' and max(Image.open(source).size)>320:mode='world'
             source.seek(0)
         with lock:
-            if mode=='world':
+            if mode=='split':
+                if split_model is None:split_model=SplitPainter()
+                doc=split_model.predict(source,budget)
+            elif mode=='joint':
+                if joint_model is None:joint_model=JointPainter()
+                doc=joint_model.predict(source,budget)
+            elif mode=='world':
                 if plan_model is None:plan_model=PlanPainter()
                 if world_model is None:world_model=WorldPainter(prior=plan_model)
                 doc=world_model.predict(source,budget)

@@ -1,6 +1,10 @@
 # Draw-JEPA · 笔序
 
-把参考图重画成可以逐笔播放、修改和导出的画板操作。Draw-JEPA 也提供一个小型动作条件世界模型，用来研究一个具体问题：画笔会互相遮挡时，提前推演几笔能让最终画面更接近目标吗？
+把参考图重画成可以逐笔播放、修改和导出的画板操作。Draw-JEPA 也提供一个小型动作条件世界模型，用来研究画笔互相遮挡时，提前推演几笔对最终画面有多大帮助。
+
+**[第八阶段 · 分离任务隐空间](SPLIT.md)** 在共享视觉主干上分别学习决策和世界状态。选择「分离模型 Ⅷ」导入图片，或在同笔数对比中切换六、七、八阶段。[模型权重](models/split/split.pt) · [逐图对照表](results/split/pairs.csv)
+
+**[第七阶段 · 联合训练实验](JOINT.md)** 将视觉、决策和世界模型接入共享表征。[联合权重](models/joint/joint.pt) · [逐图对照表](results/joint/pairs.csv)
 
 [运行画板](#快速开始) · [世界模型](WORLD.md) · [复现实验](REPRODUCE.md) · [MIT 许可证](LICENSE)
 
@@ -8,7 +12,7 @@
 
 ## 快速开始
 
-已在 Windows、Python 3.11 和 PyTorch 2.4.1 上验证。仓库包含六个阶段的推理权重和原创验证图，运行示例不需要下载训练照片或配置云端密钥。
+已在 Windows、Python 3.11 和 PyTorch 2.4.1 上验证。项目包含八个阶段的推理权重和原创验证图，运行示例不需要下载训练照片或配置云端密钥。
 
 ```powershell
 git clone https://github.com/ahao0150/Draw-JEPA.git
@@ -58,7 +62,7 @@ python -m venv .venv
 
 ![四笔遮挡实验，比较目标顺序、隐空间预测和单步策略](results/world/order.png)
 
-## 六个阶段
+## 八个阶段
 
 | 阶段 | 研究内容 | 推理入口 |
 | --- | --- | --- |
@@ -68,6 +72,8 @@ python -m venv .venv
 | [四 · 高清画板](HD.md) | 1024 坐标和羽化笔 | `hd_infer.py` |
 | [五 · 笔触规划](PLAN.md) | 单笔收益与同笔数评估 | `plan_infer.py` |
 | [六 · 动作条件 JEPA](WORLD.md) | 隐空间状态转移与局部搜索 | `world_infer.py` |
+| [七 · 共享表征](JOINT.md) | 视觉、决策、动作条件推演联合训练 | `joint_infer.py` |
+| [八 · 分离表征](SPLIT.md) | 任务私有投影、颜色隔离与梯度冲突处理 | `split_infer.py` |
 
 ## 授权与数据
 

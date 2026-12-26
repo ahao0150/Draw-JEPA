@@ -134,6 +134,7 @@ body.busy main,body.busy header{pointer-events:none}
 #budget{margin-left:auto;font-variant-numeric:tabular-nums;font-size:12px}
 #planning .tabs{margin-top:8px}
 #planning .tabs button{font-weight:600;height:33px}
+#planning .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
 #planning .tabs .active{background:var(--accent);color:white}
 #planning small{margin-top:6px}
 #notice{z-index:4;display:flex;align-items:center;gap:10px}

@@ -28,6 +28,8 @@ Thumbs.db
 !/models/hd/hd.pt
 !/models/plan/plan.pt
 !/models/world/world.pt
+!/models/joint/joint.pt
+!/models/split/split.pt
 /models/*retrained*/
 /data/**/cache/
 /data/hd/*
@@ -47,3 +49,9 @@ Thumbs.db
 /results/world/*
 !/results/world/*.json
 !/results/world/order.png
+/results/joint/*
+!/results/joint/*.json
+!/results/joint/pairs.csv
+/results/split/*
+!/results/split/*.json
+!/results/split/pairs.csv

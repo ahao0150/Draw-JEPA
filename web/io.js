@@ -27,6 +27,8 @@ async function loadImage(file,name,key='',first=false,override=''){
    const budget=$('budget').value;
    if(['plan','fixed','adapted'].includes(mode))notice('正在按 '+Number(budget).toLocaleString()+' 笔重画…',true);
    if(mode==='world')notice('正在推演多笔方案 · '+Number(budget).toLocaleString()+' 笔',true);
+   if(mode==='joint')notice('正在联合编码和推演 · '+Number(budget).toLocaleString()+' 笔',true);
+   if(mode==='split')notice('正在分支编码和推演 · '+Number(budget).toLocaleString()+' 笔',true);
    const label=$('notice').textContent;
    const elapsed=document.createElement('span'),stop=document.createElement('button');
    stop.textContent='停止等待';stop.onclick=()=>controller.abort();
@@ -131,4 +133,6 @@ $('stage3').onclick=()=>redraw('adapted');
 $('stage4').onclick=()=>redraw('fixed');
 $('stage5').onclick=()=>redraw('plan');
 $('stage6').onclick=()=>redraw('world');
+$('stage7').onclick=()=>redraw('joint');
+$('stage8').onclick=()=>redraw('split');
 $('budget').onchange=brushPanel;

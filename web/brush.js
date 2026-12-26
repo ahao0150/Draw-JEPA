@@ -124,9 +124,9 @@ function brushPanel(){
  $('rotate').hidden=brush==='radial';
  $('ramp').style.background=brush==='radial'?'radial-gradient('+color+','+second+')':'linear-gradient(90deg,'+color+','+second+')';
  $('alpha').value=Math.round(opacity*100);$('opacity').textContent=$('alpha').value+'%';
- const models={world:'世界模型 · 第六阶段',plan:'笔触规划 · 第五阶段',adapted:'高清适配 · 第三阶段',fixed:'同笔重画 · 第四阶段',hd:'高清照片 · 第四阶段',photo:'照片精绘 · 第三阶段'};
+ const models={split:'分离模型 · 第八阶段',joint:'联合模型 · 第七阶段',world:'世界模型 · 第六阶段',plan:'笔触规划 · 第五阶段',adapted:'高清适配 · 第三阶段',fixed:'同笔重画 · 第四阶段',hd:'高清照片 · 第四阶段',photo:'照片精绘 · 第三阶段'};
  $('modelName').textContent=source?(models[doc.engine]||(doc.format==='draw-jepa/2'?'彩色重画 · 第二阶段':'线稿重画 · 第一阶段')):'';
- for(const [id,mode] of [['stage3','adapted'],['stage4','fixed'],['stage5','plan'],['stage6','world']]){
+ for(const [id,mode] of [['stage3','adapted'],['stage4','fixed'],['stage5','plan'],['stage6','world'],['stage7','joint'],['stage8','split']]){
    $(id).disabled=!source;
    $(id).classList.toggle('active',doc.engine===mode&&doc.strokes.length===Number($('budget').value));
  }

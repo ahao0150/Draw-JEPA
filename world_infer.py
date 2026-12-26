@@ -19,6 +19,10 @@ class WorldPainter:
         self.horizon=horizon
         self.trace=[]
 
+    def select(self,ref,canvas,side,n):
+        candidates=self.prior.proposal(ref,canvas,side,n,False)
+        return decide(self.model,ref,canvas,candidates,self.horizon,self.beam)
+
     def plan(self,rgb,budget,iterations=4):
         if not 2500<=budget<=42000:raise ValueError('笔数范围 2500 到 42000')
         assert rgb.shape==(N,N,3)
@@ -45,8 +49,7 @@ class WorldPainter:
             cumulative+=fraction
             n=round(remain*cumulative)-(sum(map(len,parts))-len(base))
             side=min(1024,round(side*factor/8)*8)
-            candidates=self.prior.proposal(ref,canvas,side,n,False)
-            shape,col,stats=decide(self.model,ref,canvas,candidates,self.horizon,self.beam)
+            shape,col,stats=self.select(ref,canvas,side,n)
             self.trace.append(dict(side=side,strokes=n,**stats))
             layer(shape,col)
         shapes=np.concatenate(parts)

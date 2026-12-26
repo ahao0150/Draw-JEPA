@@ -1,0 +1,35 @@
+{
+  "sha": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+  "updated_tensors": {
+    "visual": 145,
+    "policy": 37,
+    "world": 17,
+    "project": 2,
+    "policy_color": 6,
+    "policy_adapter": 4,
+    "world_project": 2
+  },
+  "grad_norms": {
+    "policy": [
+      0.001659320667386055,
+      0.03022746741771698,
+      0.25784847140312195,
+      0.0,
+      0.0
+    ],
+    "world": [
+      2.4646598831168376e-05,
+      0.0,
+      0.0,
+      0.0009899380384013057,
+      0.029419228434562683
+    ]
+  },
+  "color_leakage": 0.0,
+  "max_context_ratio_16": 1.0,
+  "max_local_amplification": 1.0106215476989746,
+  "min_gate": -1.5455721616744995,
+  "max_gate": 0.016692355275154114,
+  "search_sensitivity": 1.3962116241455078,
+  "score_error": 3.814697265625e-06
+}

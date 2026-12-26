@@ -1,0 +1,22 @@
+{
+  "weights": "4838c2929fef70223602d0347d34e6a7a1e18a99b696855000d74dff7adf860f",
+  "delta": {
+    "visual": {
+      "relative_l2": 0.022859293262690285,
+      "updated_tensors": 145,
+      "total_tensors": 145
+    },
+    "policy": {
+      "relative_l2": 0.01702337388411745,
+      "updated_tensors": 37,
+      "total_tensors": 37
+    },
+    "world": {
+      "relative_l2": 0.014235094155942865,
+      "updated_tensors": 17,
+      "total_tensors": 17
+    }
+  },
+  "decision_dz": 0.0011122612049803138,
+  "world_dz": 0.16682326793670654
+}

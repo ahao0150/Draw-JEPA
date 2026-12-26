@@ -1,0 +1,2085 @@
+{
+  "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+  "mean": {
+    "5200": {
+      "sixth": {
+        "ssim": 0.850169,
+        "psnr": 31.798357,
+        "mae": 4.372606,
+        "slanted": 4.39583,
+        "smooth": 1.072919,
+        "grid": 0.142739
+      },
+      "seventh": {
+        "ssim": 0.850023,
+        "psnr": 31.795544,
+        "mae": 4.376187,
+        "slanted": 4.417674,
+        "smooth": 1.073045,
+        "grid": 0.143646
+      },
+      "eighth": {
+        "ssim": 0.849736,
+        "psnr": 31.744797,
+        "mae": 4.393538,
+        "slanted": 4.47496,
+        "smooth": 1.074716,
+        "grid": 0.142779
+      }
+    },
+    "21000": {
+      "sixth": {
+        "ssim": 0.913158,
+        "psnr": 35.117415,
+        "mae": 3.165495,
+        "slanted": 1.631706,
+        "smooth": 1.05299,
+        "grid": 0.144707
+      },
+      "seventh": {
+        "ssim": 0.913183,
+        "psnr": 35.088713,
+        "mae": 3.178248,
+        "slanted": 1.639105,
+        "smooth": 1.053893,
+        "grid": 0.145175
+      },
+      "eighth": {
+        "ssim": 0.9127,
+        "psnr": 35.045363,
+        "mae": 3.194348,
+        "slanted": 1.648922,
+        "smooth": 1.054487,
+        "grid": 0.149583
+      }
+    }
+  },
+  "ssim_wins": {
+    "5200": {
+      "sixth": 2,
+      "seventh": 2
+    },
+    "21000": {
+      "sixth": 1,
+      "seventh": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "fur_0589",
+      "ops": 5200,
+      "input": "f6f502c0791a371d36c182de836cf4e9eff4c370c774e66e3ccc0afd3fbb0242",
+      "sixth": {
+        "sha": "241fa3c5fcbe7965f9e473cf034fce851a62489bb3488456c0f7ef944801ef57",
+        "ssim": 0.74626,
+        "psnr": 26.465239,
+        "mae": 7.647509,
+        "slanted": 8.647429,
+        "smooth": 1.206841,
+        "grid": 0.194313
+      },
+      "seventh": {
+        "sha": "c14502ecaef99f89e3d6695f1cb32acead4687472f5a8d2ec0a5ca1269600141",
+        "ssim": 0.745726,
+        "psnr": 26.50695,
+        "mae": 7.639135,
+        "slanted": 8.541041,
+        "smooth": 1.205946,
+        "grid": 0.212472
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 8.57,
+      "trace": [
+        {
+          "side": 96,
+          "strokes": 187,
+          "groups": 47,
+          "changed_first": 14,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 63,
+          "reshaped": 91
+        },
+        {
+          "side": 136,
+          "strokes": 303,
+          "groups": 76,
+          "changed_first": 36,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 97,
+          "reshaped": 147
+        },
+        {
+          "side": 192,
+          "strokes": 444,
+          "groups": 111,
+          "changed_first": 31,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 126,
+          "reshaped": 215
+        },
+        {
+          "side": 256,
+          "strokes": 560,
+          "groups": 140,
+          "changed_first": 48,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 152,
+          "reshaped": 271
+        },
+        {
+          "side": 352,
+          "strokes": 654,
+          "groups": 164,
+          "changed_first": 62,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 156,
+          "reshaped": 329
+        },
+        {
+          "side": 480,
+          "strokes": 701,
+          "groups": 176,
+          "changed_first": 50,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 124,
+          "reshaped": 330
+        },
+        {
+          "side": 640,
+          "strokes": 700,
+          "groups": 175,
+          "changed_first": 56,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 105,
+          "reshaped": 335
+        },
+        {
+          "side": 864,
+          "strokes": 607,
+          "groups": 152,
+          "changed_first": 51,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 63,
+          "reshaped": 321
+        },
+        {
+          "side": 1024,
+          "strokes": 514,
+          "groups": 129,
+          "changed_first": 53,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 52,
+          "reshaped": 288
+        }
+      ],
+      "eighth": {
+        "sha": "316335e17a1e4d62b8a16894d83090c2d8bdbd7dd891da00c0c995bce4659fc4",
+        "ssim": 0.745678,
+        "psnr": 26.506158,
+        "mae": 7.640491,
+        "slanted": 8.571404,
+        "smooth": 1.208746,
+        "grid": 0.208056
+      }
+    },
+    {
+      "id": "fur_0589",
+      "ops": 21000,
+      "input": "f6f502c0791a371d36c182de836cf4e9eff4c370c774e66e3ccc0afd3fbb0242",
+      "sixth": {
+        "sha": "9cbed4ca06225c3eae118c4f113c51f41ee79b11eda8b442d5cb819c12626b51",
+        "ssim": 0.898923,
+        "psnr": 31.119186,
+        "mae": 4.683639,
+        "slanted": 3.426152,
+        "smooth": 1.18422,
+        "grid": 0.217379
+      },
+      "seventh": {
+        "sha": "3dbb57a5a1cf5a62be7d4122d5e0bda8c643755b3efc7691bbeac0abbf24469a",
+        "ssim": 0.898656,
+        "psnr": 31.085961,
+        "mae": 4.691064,
+        "slanted": 3.434332,
+        "smooth": 1.187056,
+        "grid": 0.220965
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 12.13,
+      "trace": [
+        {
+          "side": 152,
+          "strokes": 799,
+          "groups": 200,
+          "changed_first": 73,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 287,
+          "reshaped": 401
+        },
+        {
+          "side": 216,
+          "strokes": 1298,
+          "groups": 325,
+          "changed_first": 120,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 427,
+          "reshaped": 639
+        },
+        {
+          "side": 312,
+          "strokes": 1898,
+          "groups": 475,
+          "changed_first": 169,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 620,
+          "reshaped": 892
+        },
+        {
+          "side": 408,
+          "strokes": 2397,
+          "groups": 600,
+          "changed_first": 208,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 703,
+          "reshaped": 1184
+        },
+        {
+          "side": 568,
+          "strokes": 2796,
+          "groups": 699,
+          "changed_first": 304,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 741,
+          "reshaped": 1333
+        },
+        {
+          "side": 768,
+          "strokes": 2997,
+          "groups": 750,
+          "changed_first": 283,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 642,
+          "reshaped": 1499
+        },
+        {
+          "side": 1024,
+          "strokes": 2996,
+          "groups": 749,
+          "changed_first": 273,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 553,
+          "reshaped": 1355
+        },
+        {
+          "side": 1024,
+          "strokes": 2597,
+          "groups": 650,
+          "changed_first": 262,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 472,
+          "reshaped": 1242
+        },
+        {
+          "side": 1024,
+          "strokes": 2197,
+          "groups": 550,
+          "changed_first": 227,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 359,
+          "reshaped": 1090
+        }
+      ],
+      "eighth": {
+        "sha": "8309d12b262e91b6d68b56a993538612c00d6d3a29189e91b8037718977b6b8e",
+        "ssim": 0.898618,
+        "psnr": 31.092509,
+        "mae": 4.691087,
+        "slanted": 3.444359,
+        "smooth": 1.186586,
+        "grid": 0.227015
+      }
+    },
+    {
+      "id": "face_R000610",
+      "ops": 5200,
+      "input": "db8dab501d19557e037f66c26c5b986b99664c1e7a5d44b11b8d02df753feb0e",
+      "sixth": {
+        "sha": "d4e75edb75e4866055853f7f12b0aa98c03222d16ea49eadff80f0a0712e3c85",
+        "ssim": 0.8436,
+        "psnr": 30.45513,
+        "mae": 4.465081,
+        "slanted": 5.61809,
+        "smooth": 1.568893,
+        "grid": 0.006486
+      },
+      "seventh": {
+        "sha": "4ed341398f78dab070e45c17e11a58fc2c739f030eb3a7025abc173627fc7d95",
+        "ssim": 0.843334,
+        "psnr": 30.431301,
+        "mae": 4.469054,
+        "slanted": 5.798411,
+        "smooth": 1.568262,
+        "grid": 0.007327
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 9.78,
+      "trace": [
+        {
+          "side": 96,
+          "strokes": 187,
+          "groups": 47,
+          "changed_first": 21,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 68,
+          "reshaped": 75
+        },
+        {
+          "side": 136,
+          "strokes": 303,
+          "groups": 76,
+          "changed_first": 26,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 88,
+          "reshaped": 151
+        },
+        {
+          "side": 192,
+          "strokes": 444,
+          "groups": 111,
+          "changed_first": 40,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 122,
+          "reshaped": 209
+        },
+        {
+          "side": 256,
+          "strokes": 560,
+          "groups": 140,
+          "changed_first": 51,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 150,
+          "reshaped": 282
+        },
+        {
+          "side": 352,
+          "strokes": 654,
+          "groups": 164,
+          "changed_first": 57,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 154,
+          "reshaped": 342
+        },
+        {
+          "side": 480,
+          "strokes": 701,
+          "groups": 176,
+          "changed_first": 51,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 156,
+          "reshaped": 349
+        },
+        {
+          "side": 640,
+          "strokes": 700,
+          "groups": 175,
+          "changed_first": 79,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 145,
+          "reshaped": 375
+        },
+        {
+          "side": 864,
+          "strokes": 607,
+          "groups": 152,
+          "changed_first": 101,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 74,
+          "reshaped": 411
+        },
+        {
+          "side": 1024,
+          "strokes": 514,
+          "groups": 129,
+          "changed_first": 100,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 55,
+          "reshaped": 334
+        }
+      ],
+      "eighth": {
+        "sha": "6cbd9da367b4760d0349000b76ad698f8cc7e9f8957816e684c39caf76b550de",
+        "ssim": 0.841979,
+        "psnr": 30.287882,
+        "mae": 4.50621,
+        "slanted": 6.056288,
+        "smooth": 1.569868,
+        "grid": 0.009428
+      }
+    },
+    {
+      "id": "face_R000610",
+      "ops": 21000,
+      "input": "db8dab501d19557e037f66c26c5b986b99664c1e7a5d44b11b8d02df753feb0e",
+      "sixth": {
+        "sha": "7f584b26aa82572284bda6832c35a38e655f09651e809435732c1911528f92e6",
+        "ssim": 0.892231,
+        "psnr": 35.004783,
+        "mae": 3.156743,
+        "slanted": 1.31929,
+        "smooth": 1.556163,
+        "grid": 0.004887
+      },
+      "seventh": {
+        "sha": "785cea1ba58823d586b57afc997dc1f1e0fcb8d723ecbcb70ef94226bf2e7f48",
+        "ssim": 0.893105,
+        "psnr": 35.043322,
+        "mae": 3.154926,
+        "slanted": 1.341968,
+        "smooth": 1.557614,
+        "grid": 0.007029
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 17.36,
+      "trace": [
+        {
+          "side": 152,
+          "strokes": 799,
+          "groups": 200,
+          "changed_first": 70,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 282,
+          "reshaped": 387
+        },
+        {
+          "side": 216,
+          "strokes": 1298,
+          "groups": 325,
+          "changed_first": 113,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 458,
+          "reshaped": 659
+        },
+        {
+          "side": 312,
+          "strokes": 1898,
+          "groups": 475,
+          "changed_first": 159,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 688,
+          "reshaped": 949
+        },
+        {
+          "side": 408,
+          "strokes": 2397,
+          "groups": 600,
+          "changed_first": 228,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 866,
+          "reshaped": 1290
+        },
+        {
+          "side": 568,
+          "strokes": 2796,
+          "groups": 699,
+          "changed_first": 311,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 919,
+          "reshaped": 1579
+        },
+        {
+          "side": 768,
+          "strokes": 2997,
+          "groups": 750,
+          "changed_first": 378,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 817,
+          "reshaped": 1662
+        },
+        {
+          "side": 1024,
+          "strokes": 2996,
+          "groups": 749,
+          "changed_first": 362,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 623,
+          "reshaped": 1361
+        },
+        {
+          "side": 1024,
+          "strokes": 2597,
+          "groups": 650,
+          "changed_first": 294,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 585,
+          "reshaped": 1194
+        },
+        {
+          "side": 1024,
+          "strokes": 2197,
+          "groups": 550,
+          "changed_first": 266,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 517,
+          "reshaped": 1169
+        }
+      ],
+      "eighth": {
+        "sha": "eb0c599e94d4d2767cda72859fbedbf21afc50b9ef7a5df9408b7269a9e42ea3",
+        "ssim": 0.892713,
+        "psnr": 34.949327,
+        "mae": 3.179793,
+        "slanted": 1.348513,
+        "smooth": 1.558074,
+        "grid": 0.017955
+      }
+    },
+    {
+      "id": "fur_0811",
+      "ops": 5200,
+      "input": "2a6c8f9269189f8eb9b3080445cf21a8f0ac02853b6f8197541f5672aae76536",
+      "sixth": {
+        "sha": "03e0ea9677cd4826324f63af650d6364f59408569bd478b461af8b2fc37a05cc",
+        "ssim": 0.93287,
+        "psnr": 37.340085,
+        "mae": 2.568398,
+        "slanted": 1.948522,
+        "smooth": 1.298054,
+        "grid": 0.381042
+      },
+      "seventh": {
+        "sha": "874d881e26ba7ff05b72e2b49840eeb5d79aa7690950e6d989a7bbc4563ede90",
+        "ssim": 0.932742,
+        "psnr": 37.342191,
+        "mae": 2.57056,
+        "slanted": 1.937155,
+        "smooth": 1.297287,
+        "grid": 0.381323
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 8.98,
+      "trace": [
+        {
+          "side": 96,
+          "strokes": 187,
+          "groups": 47,
+          "changed_first": 19,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 51,
+          "reshaped": 95
+        },
+        {
+          "side": 136,
+          "strokes": 303,
+          "groups": 76,
+          "changed_first": 27,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 71,
+          "reshaped": 161
+        },
+        {
+          "side": 192,
+          "strokes": 444,
+          "groups": 111,
+          "changed_first": 47,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 98,
+          "reshaped": 219
+        },
+        {
+          "side": 256,
+          "strokes": 560,
+          "groups": 140,
+          "changed_first": 50,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 122,
+          "reshaped": 310
+        },
+        {
+          "side": 352,
+          "strokes": 654,
+          "groups": 164,
+          "changed_first": 66,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 129,
+          "reshaped": 351
+        },
+        {
+          "side": 480,
+          "strokes": 701,
+          "groups": 176,
+          "changed_first": 54,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 123,
+          "reshaped": 390
+        },
+        {
+          "side": 640,
+          "strokes": 700,
+          "groups": 175,
+          "changed_first": 67,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 89,
+          "reshaped": 376
+        },
+        {
+          "side": 864,
+          "strokes": 607,
+          "groups": 152,
+          "changed_first": 54,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 55,
+          "reshaped": 345
+        },
+        {
+          "side": 1024,
+          "strokes": 514,
+          "groups": 129,
+          "changed_first": 52,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 44,
+          "reshaped": 251
+        }
+      ],
+      "eighth": {
+        "sha": "4fef0fa96486f8b8eccad03ec9eb8626599d4e0d9a171d51a4c7d1cad43b8f2f",
+        "ssim": 0.932393,
+        "psnr": 37.27498,
+        "mae": 2.587297,
+        "slanted": 1.985496,
+        "smooth": 1.299883,
+        "grid": 0.382442
+      }
+    },
+    {
+      "id": "fur_0811",
+      "ops": 21000,
+      "input": "2a6c8f9269189f8eb9b3080445cf21a8f0ac02853b6f8197541f5672aae76536",
+      "sixth": {
+        "sha": "bf55990944625f49f0e627bf9242b0525a311dd5172f6096f59937fad9b8b334",
+        "ssim": 0.95825,
+        "psnr": 39.904404,
+        "mae": 1.954266,
+        "slanted": 0.858195,
+        "smooth": 1.232679,
+        "grid": 0.374941
+      },
+      "seventh": {
+        "sha": "18f1691573bd519a1486ed279e78739eaac6dc1468a5fca890bc510a3ac7d09b",
+        "ssim": 0.958223,
+        "psnr": 39.851645,
+        "mae": 1.967187,
+        "slanted": 0.876061,
+        "smooth": 1.233498,
+        "grid": 0.372429
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 11.19,
+      "trace": [
+        {
+          "side": 152,
+          "strokes": 799,
+          "groups": 200,
+          "changed_first": 58,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 281,
+          "reshaped": 425
+        },
+        {
+          "side": 216,
+          "strokes": 1298,
+          "groups": 325,
+          "changed_first": 115,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 444,
+          "reshaped": 675
+        },
+        {
+          "side": 312,
+          "strokes": 1898,
+          "groups": 475,
+          "changed_first": 191,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 613,
+          "reshaped": 1083
+        },
+        {
+          "side": 408,
+          "strokes": 2397,
+          "groups": 600,
+          "changed_first": 237,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 689,
+          "reshaped": 1472
+        },
+        {
+          "side": 568,
+          "strokes": 2796,
+          "groups": 699,
+          "changed_first": 267,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 751,
+          "reshaped": 1758
+        },
+        {
+          "side": 768,
+          "strokes": 2997,
+          "groups": 750,
+          "changed_first": 324,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 650,
+          "reshaped": 2058
+        },
+        {
+          "side": 1024,
+          "strokes": 2996,
+          "groups": 749,
+          "changed_first": 304,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 795,
+          "reshaped": 1754
+        },
+        {
+          "side": 1024,
+          "strokes": 2597,
+          "groups": 650,
+          "changed_first": 307,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 691,
+          "reshaped": 1761
+        },
+        {
+          "side": 1024,
+          "strokes": 2197,
+          "groups": 550,
+          "changed_first": 287,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 606,
+          "reshaped": 1506
+        }
+      ],
+      "eighth": {
+        "sha": "4d1c21fb3f48d8d66d09d1802343219db8074f746e9f6acb2fc999062cedf429",
+        "ssim": 0.958022,
+        "psnr": 39.796563,
+        "mae": 1.981239,
+        "slanted": 0.881113,
+        "smooth": 1.234714,
+        "grid": 0.374137
+      }
+    },
+    {
+      "id": "face_L000595",
+      "ops": 5200,
+      "input": "04e512a4894ce9fbe718ccb3fb2916656328ab395c80e5c2ab669de56937244d",
+      "sixth": {
+        "sha": "3c53fe687187768476883525e40d026550bf27d0671fc88142d7685b299108c5",
+        "ssim": 0.939648,
+        "psnr": 34.947157,
+        "mae": 2.957403,
+        "slanted": 3.262224,
+        "smooth": 0.839196,
+        "grid": 0.015498
+      },
+      "seventh": {
+        "sha": "4d5199ac84216cae660aa07f9ccf2abac2d311e2c12b94fc1d81448dc6c47428",
+        "ssim": 0.93926,
+        "psnr": 34.887795,
+        "mae": 2.985701,
+        "slanted": 3.313524,
+        "smooth": 0.839373,
+        "grid": 0.011656
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 5.81,
+      "trace": [
+        {
+          "side": 96,
+          "strokes": 187,
+          "groups": 47,
+          "changed_first": 19,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 61,
+          "reshaped": 90
+        },
+        {
+          "side": 136,
+          "strokes": 303,
+          "groups": 76,
+          "changed_first": 26,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 95,
+          "reshaped": 168
+        },
+        {
+          "side": 192,
+          "strokes": 444,
+          "groups": 111,
+          "changed_first": 39,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 145,
+          "reshaped": 216
+        },
+        {
+          "side": 256,
+          "strokes": 560,
+          "groups": 140,
+          "changed_first": 56,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 176,
+          "reshaped": 283
+        },
+        {
+          "side": 352,
+          "strokes": 654,
+          "groups": 164,
+          "changed_first": 55,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 203,
+          "reshaped": 328
+        },
+        {
+          "side": 480,
+          "strokes": 701,
+          "groups": 176,
+          "changed_first": 70,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 183,
+          "reshaped": 355
+        },
+        {
+          "side": 640,
+          "strokes": 700,
+          "groups": 175,
+          "changed_first": 47,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 188,
+          "reshaped": 312
+        },
+        {
+          "side": 864,
+          "strokes": 607,
+          "groups": 152,
+          "changed_first": 58,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 111,
+          "reshaped": 274
+        },
+        {
+          "side": 1024,
+          "strokes": 514,
+          "groups": 129,
+          "changed_first": 60,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 84,
+          "reshaped": 208
+        }
+      ],
+      "eighth": {
+        "sha": "57f7c2ec02c6db1175a0c81c42c8118253ec7da6cbde053b1b73ab2e4aa87eff",
+        "ssim": 0.938192,
+        "psnr": 34.832372,
+        "mae": 3.021357,
+        "slanted": 3.333175,
+        "smooth": 0.841634,
+        "grid": 0.007991
+      }
+    },
+    {
+      "id": "face_L000595",
+      "ops": 21000,
+      "input": "04e512a4894ce9fbe718ccb3fb2916656328ab395c80e5c2ab669de56937244d",
+      "sixth": {
+        "sha": "0ada4a33e08ae09ac31fd3ed9a9df11f7b56f8732d9bc56d1c52ac5b9e8be6e6",
+        "ssim": 0.964311,
+        "psnr": 38.388808,
+        "mae": 2.334313,
+        "slanted": 1.158932,
+        "smooth": 0.838787,
+        "grid": 0.011431
+      },
+      "seventh": {
+        "sha": "d31838d58d46cb581f01e06c82c6914c33aa4d04e221032bdb1ee25bdac289ab",
+        "ssim": 0.964212,
+        "psnr": 38.291694,
+        "mae": 2.369867,
+        "slanted": 1.157776,
+        "smooth": 0.842023,
+        "grid": 0.008787
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 10.36,
+      "trace": [
+        {
+          "side": 152,
+          "strokes": 799,
+          "groups": 200,
+          "changed_first": 57,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 290,
+          "reshaped": 427
+        },
+        {
+          "side": 216,
+          "strokes": 1298,
+          "groups": 325,
+          "changed_first": 122,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 451,
+          "reshaped": 731
+        },
+        {
+          "side": 312,
+          "strokes": 1898,
+          "groups": 475,
+          "changed_first": 195,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 735,
+          "reshaped": 963
+        },
+        {
+          "side": 408,
+          "strokes": 2397,
+          "groups": 600,
+          "changed_first": 248,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 947,
+          "reshaped": 1215
+        },
+        {
+          "side": 568,
+          "strokes": 2796,
+          "groups": 699,
+          "changed_first": 288,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 1051,
+          "reshaped": 1418
+        },
+        {
+          "side": 768,
+          "strokes": 2997,
+          "groups": 750,
+          "changed_first": 303,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 1016,
+          "reshaped": 1469
+        },
+        {
+          "side": 1024,
+          "strokes": 2996,
+          "groups": 749,
+          "changed_first": 334,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 750,
+          "reshaped": 1428
+        },
+        {
+          "side": 1024,
+          "strokes": 2597,
+          "groups": 650,
+          "changed_first": 289,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 743,
+          "reshaped": 1314
+        },
+        {
+          "side": 1024,
+          "strokes": 2197,
+          "groups": 550,
+          "changed_first": 276,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 719,
+          "reshaped": 1167
+        }
+      ],
+      "eighth": {
+        "sha": "a5bc30fc2c5e3af3cf7c224fd4c9ea72d9da05c67f1f54ffdbd4250acb1456b6",
+        "ssim": 0.963919,
+        "psnr": 38.247005,
+        "mae": 2.391287,
+        "slanted": 1.146555,
+        "smooth": 0.842839,
+        "grid": 0.009525
+      }
+    },
+    {
+      "id": "fur_0939",
+      "ops": 5200,
+      "input": "acf2e2a53e9641fc27e40fe20fdf42827b2d62bf3d5a6bd9f080f89fe1a51c73",
+      "sixth": {
+        "sha": "41e8e7fd7af39a0f7a9d00d85f273b3d3ebef2229a22b1d0064b79bdfdcffd7e",
+        "ssim": 0.869419,
+        "psnr": 32.892916,
+        "mae": 3.625729,
+        "slanted": 3.389684,
+        "smooth": 1.211701,
+        "grid": 0.271953
+      },
+      "seventh": {
+        "sha": "9a6725a76d957ea5785eb95d6c876000a31b8db5d2b69cab8e11112ad0442555",
+        "ssim": 0.869524,
+        "psnr": 32.938649,
+        "mae": 3.62068,
+        "slanted": 3.357452,
+        "smooth": 1.212585,
+        "grid": 0.27118
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 5.55,
+      "trace": [
+        {
+          "side": 96,
+          "strokes": 187,
+          "groups": 47,
+          "changed_first": 16,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 74,
+          "reshaped": 82
+        },
+        {
+          "side": 136,
+          "strokes": 303,
+          "groups": 76,
+          "changed_first": 26,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 104,
+          "reshaped": 141
+        },
+        {
+          "side": 192,
+          "strokes": 444,
+          "groups": 111,
+          "changed_first": 36,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 147,
+          "reshaped": 222
+        },
+        {
+          "side": 256,
+          "strokes": 560,
+          "groups": 140,
+          "changed_first": 51,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 181,
+          "reshaped": 293
+        },
+        {
+          "side": 352,
+          "strokes": 654,
+          "groups": 164,
+          "changed_first": 68,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 179,
+          "reshaped": 362
+        },
+        {
+          "side": 480,
+          "strokes": 701,
+          "groups": 176,
+          "changed_first": 70,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 185,
+          "reshaped": 357
+        },
+        {
+          "side": 640,
+          "strokes": 700,
+          "groups": 175,
+          "changed_first": 84,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 166,
+          "reshaped": 366
+        },
+        {
+          "side": 864,
+          "strokes": 607,
+          "groups": 152,
+          "changed_first": 79,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 113,
+          "reshaped": 335
+        },
+        {
+          "side": 1024,
+          "strokes": 514,
+          "groups": 129,
+          "changed_first": 89,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 72,
+          "reshaped": 292
+        }
+      ],
+      "eighth": {
+        "sha": "d16b5cff51a3222387bb5d64b07304c9b705db0fe8573afbfa536ec37e7c750a",
+        "ssim": 0.86969,
+        "psnr": 32.848818,
+        "mae": 3.636856,
+        "slanted": 3.461818,
+        "smooth": 1.213365,
+        "grid": 0.278476
+      }
+    },
+    {
+      "id": "fur_0939",
+      "ops": 21000,
+      "input": "acf2e2a53e9641fc27e40fe20fdf42827b2d62bf3d5a6bd9f080f89fe1a51c73",
+      "sixth": {
+        "sha": "108e9f89c7f22a5c707ceb71866b4954c8c047d8fd01f1376138329e6c98a3b8",
+        "ssim": 0.90594,
+        "psnr": 36.034788,
+        "mae": 2.881926,
+        "slanted": 1.408965,
+        "smooth": 1.205987,
+        "grid": 0.280393
+      },
+      "seventh": {
+        "sha": "5841a8b82d9fcb386a52aece08380cd40aff45b90001b46ca7ab18c7960e8d2c",
+        "ssim": 0.905959,
+        "psnr": 36.02196,
+        "mae": 2.898559,
+        "slanted": 1.408024,
+        "smooth": 1.209043,
+        "grid": 0.281101
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 10.61,
+      "trace": [
+        {
+          "side": 152,
+          "strokes": 799,
+          "groups": 200,
+          "changed_first": 60,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 307,
+          "reshaped": 422
+        },
+        {
+          "side": 216,
+          "strokes": 1298,
+          "groups": 325,
+          "changed_first": 117,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 496,
+          "reshaped": 696
+        },
+        {
+          "side": 312,
+          "strokes": 1898,
+          "groups": 475,
+          "changed_first": 147,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 695,
+          "reshaped": 1005
+        },
+        {
+          "side": 408,
+          "strokes": 2397,
+          "groups": 600,
+          "changed_first": 248,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 919,
+          "reshaped": 1266
+        },
+        {
+          "side": 568,
+          "strokes": 2796,
+          "groups": 699,
+          "changed_first": 285,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 1026,
+          "reshaped": 1431
+        },
+        {
+          "side": 768,
+          "strokes": 2997,
+          "groups": 750,
+          "changed_first": 319,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 996,
+          "reshaped": 1527
+        },
+        {
+          "side": 1024,
+          "strokes": 2996,
+          "groups": 749,
+          "changed_first": 360,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 676,
+          "reshaped": 1517
+        },
+        {
+          "side": 1024,
+          "strokes": 2597,
+          "groups": 650,
+          "changed_first": 310,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 680,
+          "reshaped": 1279
+        },
+        {
+          "side": 1024,
+          "strokes": 2197,
+          "groups": 550,
+          "changed_first": 283,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 589,
+          "reshaped": 1143
+        }
+      ],
+      "eighth": {
+        "sha": "4b61c8ddc98017a226efae0fb1803032d86e2c29f7390e2a1dc478c55cd7f734",
+        "ssim": 0.905592,
+        "psnr": 35.989113,
+        "mae": 2.915345,
+        "slanted": 1.407919,
+        "smooth": 1.209505,
+        "grid": 0.285451
+      }
+    },
+    {
+      "id": "face_M001215",
+      "ops": 5200,
+      "input": "711c069f4b71646dbead1c364f0daaa36906f483237ae9536d5a2ec04784c5af",
+      "sixth": {
+        "sha": "9f138fd5934988939970d7999d66262c303cc2de976863072cf3807a9ef99810",
+        "ssim": 0.80876,
+        "psnr": 30.938711,
+        "mae": 4.678076,
+        "slanted": 4.2842,
+        "smooth": 0.703741,
+        "grid": 0.011603
+      },
+      "seventh": {
+        "sha": "014c9f940e326c0b25f6e3dd08d27167dee36d947c86fe3b99fa222d9b9b47e0",
+        "ssim": 0.808888,
+        "psnr": 30.939881,
+        "mae": 4.680097,
+        "slanted": 4.306546,
+        "smooth": 0.70431,
+        "grid": 0.009732
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 6.8,
+      "trace": [
+        {
+          "side": 96,
+          "strokes": 187,
+          "groups": 47,
+          "changed_first": 8,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 42,
+          "reshaped": 77
+        },
+        {
+          "side": 136,
+          "strokes": 303,
+          "groups": 76,
+          "changed_first": 34,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 78,
+          "reshaped": 149
+        },
+        {
+          "side": 192,
+          "strokes": 444,
+          "groups": 111,
+          "changed_first": 42,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 109,
+          "reshaped": 216
+        },
+        {
+          "side": 256,
+          "strokes": 560,
+          "groups": 140,
+          "changed_first": 49,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 121,
+          "reshaped": 302
+        },
+        {
+          "side": 352,
+          "strokes": 654,
+          "groups": 164,
+          "changed_first": 55,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 141,
+          "reshaped": 352
+        },
+        {
+          "side": 480,
+          "strokes": 701,
+          "groups": 176,
+          "changed_first": 57,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 137,
+          "reshaped": 394
+        },
+        {
+          "side": 640,
+          "strokes": 700,
+          "groups": 175,
+          "changed_first": 59,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 121,
+          "reshaped": 345
+        },
+        {
+          "side": 864,
+          "strokes": 607,
+          "groups": 152,
+          "changed_first": 59,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 108,
+          "reshaped": 304
+        },
+        {
+          "side": 1024,
+          "strokes": 514,
+          "groups": 129,
+          "changed_first": 65,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 60,
+          "reshaped": 235
+        }
+      ],
+      "eighth": {
+        "sha": "e1a96e17247fce9421dc513c6244542e9c4bc2fc0147f60a339013ec4f7997f0",
+        "ssim": 0.808501,
+        "psnr": 30.927052,
+        "mae": 4.690976,
+        "slanted": 4.312556,
+        "smooth": 0.70688,
+        "grid": 0.007746
+      }
+    },
+    {
+      "id": "face_M001215",
+      "ops": 21000,
+      "input": "711c069f4b71646dbead1c364f0daaa36906f483237ae9536d5a2ec04784c5af",
+      "sixth": {
+        "sha": "9ff0b07d7830ddef89dd3e50f03bdd19ac74120a3b2f79e145c198ab2379d539",
+        "ssim": 0.90634,
+        "psnr": 34.204532,
+        "mae": 3.335036,
+        "slanted": 1.602358,
+        "smooth": 0.692099,
+        "grid": 0.001407
+      },
+      "seventh": {
+        "sha": "7a9bff706b84fd34bedf3d55eb453ccb7db7c04b45a97d99fbb42b3c8f6fc30a",
+        "ssim": 0.905889,
+        "psnr": 34.195342,
+        "mae": 3.346345,
+        "slanted": 1.597524,
+        "smooth": 0.692092,
+        "grid": 0.003717
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 10.94,
+      "trace": [
+        {
+          "side": 152,
+          "strokes": 799,
+          "groups": 200,
+          "changed_first": 75,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 243,
+          "reshaped": 398
+        },
+        {
+          "side": 216,
+          "strokes": 1298,
+          "groups": 325,
+          "changed_first": 110,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 409,
+          "reshaped": 681
+        },
+        {
+          "side": 312,
+          "strokes": 1898,
+          "groups": 475,
+          "changed_first": 183,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 661,
+          "reshaped": 946
+        },
+        {
+          "side": 408,
+          "strokes": 2397,
+          "groups": 600,
+          "changed_first": 228,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 810,
+          "reshaped": 1281
+        },
+        {
+          "side": 568,
+          "strokes": 2796,
+          "groups": 699,
+          "changed_first": 277,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 878,
+          "reshaped": 1473
+        },
+        {
+          "side": 768,
+          "strokes": 2997,
+          "groups": 750,
+          "changed_first": 322,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 797,
+          "reshaped": 1484
+        },
+        {
+          "side": 1024,
+          "strokes": 2996,
+          "groups": 749,
+          "changed_first": 332,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 572,
+          "reshaped": 1259
+        },
+        {
+          "side": 1024,
+          "strokes": 2597,
+          "groups": 650,
+          "changed_first": 270,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 561,
+          "reshaped": 1156
+        },
+        {
+          "side": 1024,
+          "strokes": 2197,
+          "groups": 550,
+          "changed_first": 246,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 478,
+          "reshaped": 1090
+        }
+      ],
+      "eighth": {
+        "sha": "1cdfda0b7d048f7fcef25dd9868e6bae4a470d472508f4bdd1990933cb029ec0",
+        "ssim": 0.905203,
+        "psnr": 34.145466,
+        "mae": 3.361401,
+        "slanted": 1.628425,
+        "smooth": 0.693949,
+        "grid": 0.010284
+      }
+    },
+    {
+      "id": "face_T000486",
+      "ops": 5200,
+      "input": "7fba1a19fcd851ffe4b794d260191f2c13b1d4104856a4f1202c03165f0f3620",
+      "sixth": {
+        "sha": "e873e7193f449da780969f55ec86ce265f861e31b230b54024adcedf69bf9b2e",
+        "ssim": 0.805503,
+        "psnr": 29.941391,
+        "mae": 4.782982,
+        "slanted": 3.198268,
+        "smooth": 0.651267,
+        "grid": 0.01336
+      },
+      "seventh": {
+        "sha": "ba668600be7400e77d496a682a5ede37636929ac7ee5e830afc87f04b3939508",
+        "ssim": 0.805321,
+        "psnr": 29.948419,
+        "mae": 4.780353,
+        "slanted": 3.221073,
+        "smooth": 0.65189,
+        "grid": 0.010076
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 5.82,
+      "trace": [
+        {
+          "side": 96,
+          "strokes": 187,
+          "groups": 47,
+          "changed_first": 10,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 62,
+          "reshaped": 78
+        },
+        {
+          "side": 136,
+          "strokes": 303,
+          "groups": 76,
+          "changed_first": 33,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 88,
+          "reshaped": 150
+        },
+        {
+          "side": 192,
+          "strokes": 444,
+          "groups": 111,
+          "changed_first": 39,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 121,
+          "reshaped": 188
+        },
+        {
+          "side": 256,
+          "strokes": 560,
+          "groups": 140,
+          "changed_first": 56,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 131,
+          "reshaped": 256
+        },
+        {
+          "side": 352,
+          "strokes": 654,
+          "groups": 164,
+          "changed_first": 51,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 146,
+          "reshaped": 293
+        },
+        {
+          "side": 480,
+          "strokes": 701,
+          "groups": 176,
+          "changed_first": 65,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 157,
+          "reshaped": 328
+        },
+        {
+          "side": 640,
+          "strokes": 700,
+          "groups": 175,
+          "changed_first": 66,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 129,
+          "reshaped": 333
+        },
+        {
+          "side": 864,
+          "strokes": 607,
+          "groups": 152,
+          "changed_first": 60,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 96,
+          "reshaped": 330
+        },
+        {
+          "side": 1024,
+          "strokes": 514,
+          "groups": 129,
+          "changed_first": 53,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 63,
+          "reshaped": 267
+        }
+      ],
+      "eighth": {
+        "sha": "a45c40451ab8c5edd80f1f22097ee963c766412f9147bcb594e4c838a68dae89",
+        "ssim": 0.806281,
+        "psnr": 29.978372,
+        "mae": 4.769463,
+        "slanted": 3.169176,
+        "smooth": 0.651847,
+        "grid": 0.002975
+      }
+    },
+    {
+      "id": "face_T000486",
+      "ops": 21000,
+      "input": "7fba1a19fcd851ffe4b794d260191f2c13b1d4104856a4f1202c03165f0f3620",
+      "sixth": {
+        "sha": "1b73b7550bfcc53bcdb28fe605a7ba36c38e9a34206dab4fc4c5e9cfd7ebb92d",
+        "ssim": 0.854818,
+        "psnr": 31.069613,
+        "mae": 3.926379,
+        "slanted": 1.466088,
+        "smooth": 0.627233,
+        "grid": 0.010231
+      },
+      "seventh": {
+        "sha": "bc6c84995f1dffc16c32c48f39d5d724e8f42dbc234d529a00c6445b6cb37155",
+        "ssim": 0.855409,
+        "psnr": 31.073797,
+        "mae": 3.923633,
+        "slanted": 1.474954,
+        "smooth": 0.622555,
+        "grid": 0.012586
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 10.28,
+      "trace": [
+        {
+          "side": 152,
+          "strokes": 799,
+          "groups": 200,
+          "changed_first": 70,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 261,
+          "reshaped": 404
+        },
+        {
+          "side": 216,
+          "strokes": 1298,
+          "groups": 325,
+          "changed_first": 126,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 444,
+          "reshaped": 583
+        },
+        {
+          "side": 312,
+          "strokes": 1898,
+          "groups": 475,
+          "changed_first": 153,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 632,
+          "reshaped": 885
+        },
+        {
+          "side": 408,
+          "strokes": 2397,
+          "groups": 600,
+          "changed_first": 224,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 817,
+          "reshaped": 1184
+        },
+        {
+          "side": 568,
+          "strokes": 2796,
+          "groups": 699,
+          "changed_first": 231,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 872,
+          "reshaped": 1458
+        },
+        {
+          "side": 768,
+          "strokes": 2997,
+          "groups": 750,
+          "changed_first": 270,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 913,
+          "reshaped": 1641
+        },
+        {
+          "side": 1024,
+          "strokes": 2996,
+          "groups": 749,
+          "changed_first": 305,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 799,
+          "reshaped": 1526
+        },
+        {
+          "side": 1024,
+          "strokes": 2597,
+          "groups": 650,
+          "changed_first": 290,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 679,
+          "reshaped": 1461
+        },
+        {
+          "side": 1024,
+          "strokes": 2197,
+          "groups": 550,
+          "changed_first": 252,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 573,
+          "reshaped": 1288
+        }
+      ],
+      "eighth": {
+        "sha": "4e8e74f30da89194e9de2e56b521cdea5edb4fcc3a5122d03343c3a50d1a3b83",
+        "ssim": 0.854298,
+        "psnr": 31.049244,
+        "mae": 3.939854,
+        "slanted": 1.486881,
+        "smooth": 0.62299,
+        "grid": 0.015377
+      }
+    },
+    {
+      "id": "fur_0857",
+      "ops": 5200,
+      "input": "d387ba2247e32482bcaefaea6e06bf2257afa131f2fa8526f4c08e7f4306e5c5",
+      "sixth": {
+        "sha": "b63c91294b71022e49d1c97b3dbe305dd3ac5206ba0c7d1bf8b1cf09c8dc43b6",
+        "ssim": 0.855292,
+        "psnr": 31.406224,
+        "mae": 4.255667,
+        "slanted": 4.81822,
+        "smooth": 1.103658,
+        "grid": 0.247658
+      },
+      "seventh": {
+        "sha": "545066ce6cfec97813453ad22e21341e470ad6717c9b1fba49e75f1db5a620a8",
+        "ssim": 0.855391,
+        "psnr": 31.369162,
+        "mae": 4.263916,
+        "slanted": 4.866191,
+        "smooth": 1.104707,
+        "grid": 0.245399
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 5.18,
+      "trace": [
+        {
+          "side": 96,
+          "strokes": 187,
+          "groups": 47,
+          "changed_first": 22,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 47,
+          "reshaped": 88
+        },
+        {
+          "side": 136,
+          "strokes": 303,
+          "groups": 76,
+          "changed_first": 29,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 84,
+          "reshaped": 156
+        },
+        {
+          "side": 192,
+          "strokes": 444,
+          "groups": 111,
+          "changed_first": 37,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 118,
+          "reshaped": 218
+        },
+        {
+          "side": 256,
+          "strokes": 560,
+          "groups": 140,
+          "changed_first": 54,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 132,
+          "reshaped": 304
+        },
+        {
+          "side": 352,
+          "strokes": 654,
+          "groups": 164,
+          "changed_first": 64,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 159,
+          "reshaped": 312
+        },
+        {
+          "side": 480,
+          "strokes": 701,
+          "groups": 176,
+          "changed_first": 66,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 144,
+          "reshaped": 342
+        },
+        {
+          "side": 640,
+          "strokes": 700,
+          "groups": 175,
+          "changed_first": 63,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 119,
+          "reshaped": 331
+        },
+        {
+          "side": 864,
+          "strokes": 607,
+          "groups": 152,
+          "changed_first": 59,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 86,
+          "reshaped": 288
+        },
+        {
+          "side": 1024,
+          "strokes": 514,
+          "groups": 129,
+          "changed_first": 53,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 50,
+          "reshaped": 252
+        }
+      ],
+      "eighth": {
+        "sha": "78be8b39d0ea613c207590b659855df52faeb41a2152f960d901ef605b58bb0b",
+        "ssim": 0.855175,
+        "psnr": 31.302743,
+        "mae": 4.295655,
+        "slanted": 4.909767,
+        "smooth": 1.105508,
+        "grid": 0.245117
+      }
+    },
+    {
+      "id": "fur_0857",
+      "ops": 21000,
+      "input": "d387ba2247e32482bcaefaea6e06bf2257afa131f2fa8526f4c08e7f4306e5c5",
+      "sixth": {
+        "sha": "f29b0268860832a967a9a5532b9e4ff8ec99a69d6dfba3c1ec95a0aab8711f30",
+        "ssim": 0.924448,
+        "psnr": 35.213209,
+        "mae": 3.051656,
+        "slanted": 1.813667,
+        "smooth": 1.086749,
+        "grid": 0.25699
+      },
+      "seventh": {
+        "sha": "ce55b3e1fc14c81519b1534beeae65396c50390ef6cb1a0a14b086987c9473ae",
+        "ssim": 0.924011,
+        "psnr": 35.145984,
+        "mae": 3.074403,
+        "slanted": 1.822205,
+        "smooth": 1.087263,
+        "grid": 0.254789
+      },
+      "weights": "6bdcb60438ef26454f1bf9da956a4587c4182e4b63ea888b3fe3b65654f67ece",
+      "seconds": 9.95,
+      "trace": [
+        {
+          "side": 152,
+          "strokes": 799,
+          "groups": 200,
+          "changed_first": 64,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 279,
+          "reshaped": 427
+        },
+        {
+          "side": 216,
+          "strokes": 1298,
+          "groups": 325,
+          "changed_first": 110,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 476,
+          "reshaped": 622
+        },
+        {
+          "side": 312,
+          "strokes": 1898,
+          "groups": 475,
+          "changed_first": 150,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 653,
+          "reshaped": 957
+        },
+        {
+          "side": 408,
+          "strokes": 2397,
+          "groups": 600,
+          "changed_first": 238,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 739,
+          "reshaped": 1344
+        },
+        {
+          "side": 568,
+          "strokes": 2796,
+          "groups": 699,
+          "changed_first": 252,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 736,
+          "reshaped": 1571
+        },
+        {
+          "side": 768,
+          "strokes": 2997,
+          "groups": 750,
+          "changed_first": 281,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 801,
+          "reshaped": 1635
+        },
+        {
+          "side": 1024,
+          "strokes": 2996,
+          "groups": 749,
+          "changed_first": 324,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 551,
+          "reshaped": 1452
+        },
+        {
+          "side": 1024,
+          "strokes": 2597,
+          "groups": 650,
+          "changed_first": 286,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 527,
+          "reshaped": 1482
+        },
+        {
+          "side": 1024,
+          "strokes": 2197,
+          "groups": 550,
+          "changed_first": 258,
+          "horizon": 4,
+          "beam": 4,
+          "moved": 474,
+          "reshaped": 1326
+        }
+      ],
+      "eighth": {
+        "sha": "89ef90a34d68391637deaacbea7f81ec14e74239b0bd8d78eef71a0c03c97933",
+        "ssim": 0.923235,
+        "psnr": 35.093681,
+        "mae": 3.094782,
+        "slanted": 1.847607,
+        "smooth": 1.087236,
+        "grid": 0.256916
+      }
+    }
+  ]
+}

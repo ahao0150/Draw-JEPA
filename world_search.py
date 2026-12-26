@@ -93,11 +93,15 @@ def search(model,xy,z0,goal,choices,h,beam,inverse):
     return best,diff
 
 @torch.inference_mode()
-def decide(model,ref,canvas,shapes,horizon=4,beam=4):
+def decide(model,ref,canvas,shapes,horizon=4,beam=4,shared=None):
     device=next(model.parameters()).device
     inverse=torch.linalg.pinv(model.ink.weight)
-    ref=torch.as_tensor(ref,device=device)/255
-    canvas=torch.as_tensor(canvas,device=device)/255
+    if shared is None:
+        ref=torch.as_tensor(ref,device=device)/255
+        canvas=torch.as_tensor(canvas,device=device)/255
+    else:
+        target,initial=shared
+        assert target.shape==initial.shape==(1024,1024,model.ink.out_features)
     idx=cluster(shapes,horizon)
     base=torch.tensor(shapes[idx],device=device)
     paths=[];changes=[]
@@ -105,8 +109,12 @@ def decide(model,ref,canvas,shapes,horizon=4,beam=4):
         cand=alternatives(group)
         xy=sample_points(cand)
         px=xy.long()
-        z=model.encoder(canvas[px[...,1],px[...,0]])
-        goal=model.encoder(ref[px[...,1],px[...,0]])
+        if shared is None:
+            z=model.encoder(canvas[px[...,1],px[...,0]])
+            goal=model.encoder(ref[px[...,1],px[...,0]])
+        else:
+            z=initial[px[...,1],px[...,0]]
+            goal=target[px[...,1],px[...,0]]
         out,changed=search(model,xy,z,goal,cand,h,min(beam,VARIANTS*h),inverse)
         paths.append(out.reshape(-1,9))
         changes.append(changed)

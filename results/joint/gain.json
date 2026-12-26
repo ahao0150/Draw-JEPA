@@ -1,0 +1,8 @@
+{
+  "windows": 384,
+  "mean": {
+    "sixth": 0.9640977973661696,
+    "seventh": 0.9692763281442845,
+    "seventh_without_adapter": 0.9678194448739911
+  }
+}

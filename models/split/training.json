@@ -1,0 +1,340 @@
+{
+  "config": {
+    "steps": 1600,
+    "batch": 8,
+    "device": "cuda",
+    "seed": 726,
+    "weights": {
+      "visual": 0.7,
+      "policy": 1.0,
+      "context": 18.0,
+      "physical": 200.0
+    },
+    "rates": {
+      "visual": 7e-06,
+      "policy": 2.5e-05,
+      "world": 0.00014,
+      "project": 0.00023,
+      "readout": 0.0003,
+      "policy_adapter": 0.00038,
+      "policy_color": 9e-05,
+      "world_project": 0.0008,
+      "world_readout": 0.001
+    },
+    "parameters": 7673999,
+    "parents": {
+      "joint": "4838c2929fef70223602d0347d34e6a7a1e18a99b696855000d74dff7adf860f",
+      "world": "65cafa71fa1e2c42c89ad59af3734ba0c49d44bd4ddf42c51ce8f887befe8808"
+    },
+    "index": "8fead8f602f23ac777ceaeccc62037d9accc8c06b9e5c4c3a09c765f22367f0a",
+    "images": 956,
+    "native": 64
+  },
+  "log": [
+    {
+      "step": 1,
+      "seconds": 0.94,
+      "loss": 0.09296580404043198,
+      "conflicts": 1,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.0006841540453024209,
+      "post_minimum": 0.0006841538706794381,
+      "visual": 0.008428020402789116,
+      "policy": 0.061532508581876755,
+      "context": 0.0012435207609087229,
+      "physical": 1.57515169121325e-05
+    },
+    {
+      "step": 100,
+      "seconds": 12.97,
+      "loss": 0.138912171125412,
+      "conflicts": 54,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.008844873867928982,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.02149919793009758,
+      "policy": 0.10412686318159103,
+      "context": 0.0009589758701622486,
+      "physical": 1.237157266587019e-05
+    },
+    {
+      "step": 200,
+      "seconds": 24.68,
+      "loss": 0.10774429887533188,
+      "conflicts": 104,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.019276883453130722,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.013690348714590073,
+      "policy": 0.07468618452548981,
+      "context": 0.0011961087584495544,
+      "physical": 9.724568371893838e-06
+    },
+    {
+      "step": 300,
+      "seconds": 36.68,
+      "loss": 0.0820109099149704,
+      "conflicts": 166,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.02739322930574417,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.010937763378024101,
+      "policy": 0.04766957089304924,
+      "context": 0.0013622752157971263,
+      "physical": 1.0819789167726412e-05
+    },
+    {
+      "step": 400,
+      "seconds": 48.59,
+      "loss": 0.11680194735527039,
+      "conflicts": 215,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.042948443442583084,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.015454275533556938,
+      "policy": 0.07927194982767105,
+      "context": 0.0013785355258733034,
+      "physical": 9.491863238508813e-06
+    },
+    {
+      "step": 500,
+      "seconds": 60.7,
+      "loss": 0.15267905592918396,
+      "conflicts": 268,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.049950819462537766,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.014789564535021782,
+      "policy": 0.10422232002019882,
+      "context": 0.0019318046979606152,
+      "physical": 1.6657802916597575e-05
+    },
+    {
+      "step": 600,
+      "seconds": 72.61,
+      "loss": 0.10643830895423889,
+      "conflicts": 319,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.049950819462537766,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.008881271816790104,
+      "policy": 0.056481968611478806,
+      "context": 0.0023233997635543346,
+      "physical": 9.591274647391401e-06
+    },
+    {
+      "step": 700,
+      "seconds": 84.36,
+      "loss": 0.11327075213193893,
+      "conflicts": 375,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.07590696960687637,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.01123732142150402,
+      "policy": 0.06985057890415192,
+      "context": 0.001901594689115882,
+      "physical": 6.62675029161619e-06
+    },
+    {
+      "step": 800,
+      "seconds": 96.12,
+      "loss": 0.12035233527421951,
+      "conflicts": 430,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.07590696960687637,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.010341438464820385,
+      "policy": 0.07933208346366882,
+      "context": 0.0017686262726783752,
+      "physical": 9.72985344560584e-06
+    },
+    {
+      "step": 900,
+      "seconds": 108.4,
+      "loss": 0.16634772717952728,
+      "conflicts": 491,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.07590696960687637,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.014718244783580303,
+      "policy": 0.0946003869175911,
+      "context": 0.0032591831404715776,
+      "physical": 1.389631324855145e-05
+    },
+    {
+      "step": 1000,
+      "seconds": 120.6,
+      "loss": 0.11602594703435898,
+      "conflicts": 551,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.07590696960687637,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.013567417860031128,
+      "policy": 0.05489717051386833,
+      "context": 0.0027986562345176935,
+      "physical": 6.278852652030764e-06
+    },
+    {
+      "step": 1100,
+      "seconds": 132.41,
+      "loss": 0.15873278677463531,
+      "conflicts": 611,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.07590696960687637,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.020117729902267456,
+      "policy": 0.10890676826238632,
+      "context": 0.0018475898541510105,
+      "physical": 1.243491715285927e-05
+    },
+    {
+      "step": 1200,
+      "seconds": 144.0,
+      "loss": 0.107630155980587,
+      "conflicts": 665,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.07590696960687637,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.007878265343606472,
+      "policy": 0.03135228529572487,
+      "context": 0.003759515006095171,
+      "physical": 1.5459114365512505e-05
+    },
+    {
+      "step": 1300,
+      "seconds": 156.07,
+      "loss": 0.16048406064510345,
+      "conflicts": 721,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.07590696960687637,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.018313273787498474,
+      "policy": 0.11639600247144699,
+      "context": 0.0016946110408753157,
+      "physical": 3.82875850846176e-06
+    },
+    {
+      "step": 1400,
+      "seconds": 167.76,
+      "loss": 0.07490139454603195,
+      "conflicts": 770,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.07590696960687637,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.008623981848359108,
+      "policy": 0.039862584322690964,
+      "context": 0.0015579694882035255,
+      "physical": 4.792852450918872e-06
+    },
+    {
+      "step": 1500,
+      "seconds": 179.48,
+      "loss": 0.24975252151489258,
+      "conflicts": 823,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.07590696960687637,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.024808557704091072,
+      "policy": 0.14818184077739716,
+      "context": 0.004354520700871944,
+      "physical": 2.9116588848410174e-05
+    },
+    {
+      "step": 1600,
+      "seconds": 191.51,
+      "loss": 0.12001419067382812,
+      "conflicts": 868,
+      "residual_conflicts": 0,
+      "minimum_cosine": -0.07590696960687637,
+      "post_minimum": 1.2246309779584408e-06,
+      "visual": 0.010913961566984653,
+      "policy": 0.07987263053655624,
+      "context": 0.0017488766461610794,
+      "physical": 5.11006419401383e-06
+    }
+  ],
+  "audit": [
+    {
+      "step": 1,
+      "gradients": {
+        "visual": {
+          "shared": 0.00015716507914476097,
+          "policy_head": 0.0,
+          "policy_color": 0.0,
+          "world_head": 0.0,
+          "color": 0.0,
+          "physics": 0.0,
+          "context": 0.0
+        },
+        "policy": {
+          "shared": 4.1856001189444214e-05,
+          "policy_head": 0.0318550281226635,
+          "policy_color": 0.00025740612181834877,
+          "world_head": 0.0,
+          "color": 0.0,
+          "physics": 0.0,
+          "context": 0.0
+        },
+        "context": {
+          "shared": 0.00014454299525823444,
+          "policy_head": 0.0,
+          "policy_color": 0.0,
+          "world_head": 0.018928496167063713,
+          "color": 0.0,
+          "physics": 0.0,
+          "context": 0.0037125814706087112
+        },
+        "physical": {
+          "shared": 0.0,
+          "policy_head": 0.0,
+          "policy_color": 0.0,
+          "world_head": 0.0,
+          "color": 0.13071878254413605,
+          "physics": 0.13766780495643616,
+          "context": 0.0
+        }
+      }
+    },
+    {
+      "step": 1600,
+      "gradients": {
+        "visual": {
+          "shared": 0.00018136019934900105,
+          "policy_head": 0.0,
+          "policy_color": 0.0,
+          "world_head": 0.0,
+          "color": 0.0,
+          "physics": 0.0,
+          "context": 0.0
+        },
+        "policy": {
+          "shared": 6.0875372582813725e-05,
+          "policy_head": 0.04029248654842377,
+          "policy_color": 0.0003661004884634167,
+          "world_head": 0.0,
+          "color": 0.0,
+          "physics": 0.0,
+          "context": 0.0
+        },
+        "context": {
+          "shared": 0.00014250339881982654,
+          "policy_head": 0.0,
+          "policy_color": 0.0,
+          "world_head": 0.0034127887338399887,
+          "color": 0.0,
+          "physics": 0.0,
+          "context": 0.05370309576392174
+        },
+        "physical": {
+          "shared": 0.0,
+          "policy_head": 0.0,
+          "policy_color": 0.0,
+          "world_head": 0.0,
+          "color": 0.03135150298476219,
+          "physics": 0.08954471349716187,
+          "context": 0.0
+        }
+      }
+    }
+  ]
+}
