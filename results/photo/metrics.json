@@ -1,0 +1,1602 @@
+{
+  "parent": "25040eb395d7aa0a3c57fb260ec191807a35f6f10c1c7657fdf18223efc8e89b",
+  "weights": "ac1494346295bacae3cfba99eb3bf5d219b7fcebc48b6caccbcea512f0daaa68",
+  "summary": {
+    "held": {
+      "stage2": {
+        "eyes": 0.8624,
+        "fur": 0.77835,
+        "hair": 0.82294,
+        "light_mae": 0.97866,
+        "mae": 5.55113,
+        "mouth": 0.8676,
+        "nose": 0.90102,
+        "ops": 1465.8125,
+        "points": 15851.125,
+        "psnr": 29.08581,
+        "ssim": 0.86098,
+        "texture_mae": 5.18819
+      },
+      "equal": {
+        "eyes": 0.906,
+        "fur": 0.81698,
+        "hair": 0.87189,
+        "light_mae": 0.58682,
+        "mae": 4.94562,
+        "mouth": 0.91751,
+        "nose": 0.89135,
+        "ops": 1465.8125,
+        "points": 27031.5625,
+        "psnr": 31.94362,
+        "ssim": 0.87314,
+        "texture_mae": 4.50334
+      },
+      "stage3": {
+        "eyes": 0.96827,
+        "fur": 0.93558,
+        "hair": 0.9539,
+        "light_mae": 0.18978,
+        "mae": 2.94994,
+        "mouth": 0.97304,
+        "nose": 0.96223,
+        "ops": 5200.0,
+        "points": 46615.75,
+        "psnr": 36.80456,
+        "ssim": 0.9445,
+        "texture_mae": 2.74031
+      },
+      "constant": {
+        "eyes": 0.87488,
+        "fur": 0.77755,
+        "hair": 0.80642,
+        "light_mae": 0.60814,
+        "mae": 5.43681,
+        "mouth": 0.88836,
+        "nose": 0.874,
+        "ops": 1465.8125,
+        "points": 26343.6875,
+        "psnr": 30.44194,
+        "ssim": 0.85871,
+        "texture_mae": 5.01806
+      }
+    },
+    "faces": {
+      "stage2": {
+        "eyes": 0.8624,
+        "hair": 0.82294,
+        "light_mae": 0.89994,
+        "mae": 4.60487,
+        "mouth": 0.8676,
+        "nose": 0.90102,
+        "ops": 1439.125,
+        "points": 14518.5,
+        "psnr": 29.016,
+        "ssim": 0.88774,
+        "texture_mae": 4.27216
+      },
+      "equal": {
+        "eyes": 0.906,
+        "hair": 0.87189,
+        "light_mae": 0.46394,
+        "mae": 3.76375,
+        "mouth": 0.91751,
+        "nose": 0.89135,
+        "ops": 1439.125,
+        "points": 25204.75,
+        "psnr": 32.92562,
+        "ssim": 0.90926,
+        "texture_mae": 3.3477
+      },
+      "stage3": {
+        "eyes": 0.96827,
+        "hair": 0.9539,
+        "light_mae": 0.15266,
+        "mae": 2.19225,
+        "mouth": 0.97304,
+        "nose": 0.96223,
+        "ops": 5200.0,
+        "points": 44561.75,
+        "psnr": 38.03312,
+        "ssim": 0.95998,
+        "texture_mae": 1.98706
+      },
+      "constant": {
+        "eyes": 0.87488,
+        "hair": 0.80642,
+        "light_mae": 0.5446,
+        "mae": 4.4255,
+        "mouth": 0.88836,
+        "nose": 0.874,
+        "ops": 1439.125,
+        "points": 25040.875,
+        "psnr": 30.90488,
+        "ssim": 0.88779,
+        "texture_mae": 3.98882
+      }
+    },
+    "cats": {
+      "stage2": {
+        "fur": 0.77835,
+        "light_mae": 1.05737,
+        "mae": 6.49737,
+        "ops": 1492.5,
+        "points": 17183.75,
+        "psnr": 29.15563,
+        "ssim": 0.83423,
+        "texture_mae": 6.10421
+      },
+      "equal": {
+        "fur": 0.81698,
+        "light_mae": 0.7097,
+        "mae": 6.1275,
+        "ops": 1492.5,
+        "points": 28858.375,
+        "psnr": 30.96162,
+        "ssim": 0.83702,
+        "texture_mae": 5.65899
+      },
+      "stage3": {
+        "fur": 0.93558,
+        "light_mae": 0.2269,
+        "mae": 3.70762,
+        "ops": 5200.0,
+        "points": 48669.75,
+        "psnr": 35.576,
+        "ssim": 0.92903,
+        "texture_mae": 3.49355
+      },
+      "constant": {
+        "fur": 0.77755,
+        "light_mae": 0.67169,
+        "mae": 6.44813,
+        "ops": 1492.5,
+        "points": 27646.5,
+        "psnr": 29.979,
+        "ssim": 0.82963,
+        "texture_mae": 6.0473
+      }
+    },
+    "previous": {
+      "stage2": {
+        "light_mae": 1.28303,
+        "mae": 6.24833,
+        "ops": 1497.0,
+        "points": 16215.33333,
+        "psnr": 26.86667,
+        "ssim": 0.85114,
+        "texture_mae": 5.98487
+      },
+      "equal": {
+        "light_mae": 0.75963,
+        "mae": 5.54267,
+        "ops": 1497.0,
+        "points": 28302.0,
+        "psnr": 29.756,
+        "ssim": 0.86428,
+        "texture_mae": 5.08837
+      },
+      "stage3": {
+        "light_mae": 0.23613,
+        "mae": 3.14167,
+        "ops": 5200.0,
+        "points": 47568.33333,
+        "psnr": 34.85967,
+        "ssim": 0.94491,
+        "texture_mae": 2.9581
+      },
+      "constant": {
+        "light_mae": 0.8882,
+        "mae": 6.37533,
+        "ops": 1497.0,
+        "points": 27022.33333,
+        "psnr": 28.12,
+        "ssim": 0.8404,
+        "texture_mae": 5.90647
+      }
+    },
+    "textures": {
+      "stage2": {
+        "light_mae": 2.10807,
+        "mae": 13.648,
+        "ops": 1510.33333,
+        "points": 20892.66667,
+        "psnr": 23.037,
+        "ssim": 0.70833,
+        "texture_mae": 13.25587
+      },
+      "equal": {
+        "light_mae": 1.28197,
+        "mae": 12.89067,
+        "ops": 1510.33333,
+        "points": 28054.66667,
+        "psnr": 24.47033,
+        "ssim": 0.75011,
+        "texture_mae": 12.54623
+      },
+      "stage3": {
+        "light_mae": 0.454,
+        "mae": 7.398,
+        "ops": 5200.0,
+        "points": 50600.33333,
+        "psnr": 30.166,
+        "ssim": 0.92577,
+        "texture_mae": 7.3561
+      },
+      "constant": {
+        "light_mae": 1.38533,
+        "mae": 13.703,
+        "ops": 1510.33333,
+        "points": 27129.33333,
+        "psnr": 23.77267,
+        "ssim": 0.7174,
+        "texture_mae": 13.30383
+      }
+    },
+    "all": {
+      "stage2": {
+        "eyes": 0.8624,
+        "fur": 0.77835,
+        "hair": 0.82294,
+        "light_mae": 1.17417,
+        "mae": 6.75032,
+        "mouth": 0.8676,
+        "nose": 0.90102,
+        "ops": 1476.13636,
+        "points": 16588.27273,
+        "psnr": 27.95836,
+        "ssim": 0.83883,
+        "texture_mae": 6.39696
+      },
+      "equal": {
+        "eyes": 0.906,
+        "fur": 0.81698,
+        "hair": 0.87189,
+        "light_mae": 0.70518,
+        "mae": 6.11045,
+        "mouth": 0.91751,
+        "nose": 0.89135,
+        "ops": 1476.13636,
+        "points": 27344.31818,
+        "psnr": 30.62623,
+        "ssim": 0.85516,
+        "texture_mae": 5.67988
+      },
+      "stage3": {
+        "eyes": 0.96827,
+        "fur": 0.93558,
+        "hair": 0.9539,
+        "light_mae": 0.23213,
+        "mae": 3.58264,
+        "mouth": 0.97304,
+        "nose": 0.96223,
+        "ops": 5200.0,
+        "points": 47289.0,
+        "psnr": 35.63409,
+        "ssim": 0.94201,
+        "texture_mae": 3.39943
+      },
+      "constant": {
+        "eyes": 0.87488,
+        "fur": 0.77755,
+        "hair": 0.80642,
+        "light_mae": 0.75231,
+        "mae": 6.692,
+        "mouth": 0.88836,
+        "nose": 0.874,
+        "ops": 1476.13636,
+        "points": 26543.36364,
+        "psnr": 29.21586,
+        "ssim": 0.83694,
+        "texture_mae": 6.26909
+      }
+    }
+  },
+  "roi": {
+    "face": [
+      [
+        [
+          59,
+          88,
+          188,
+          128
+        ],
+        [
+          97,
+          122,
+          154,
+          163
+        ],
+        [
+          83,
+          158,
+          176,
+          196
+        ]
+      ],
+      [
+        [
+          53,
+          99,
+          177,
+          139
+        ],
+        [
+          87,
+          133,
+          145,
+          171
+        ],
+        [
+          77,
+          168,
+          160,
+          203
+        ]
+      ],
+      [
+        [
+          54,
+          61,
+          131,
+          93
+        ],
+        [
+          61,
+          89,
+          102,
+          114
+        ],
+        [
+          55,
+          111,
+          121,
+          142
+        ]
+      ],
+      [
+        [
+          80,
+          117,
+          181,
+          147
+        ],
+        [
+          100,
+          142,
+          149,
+          179
+        ],
+        [
+          95,
+          181,
+          166,
+          210
+        ]
+      ],
+      [
+        [
+          63,
+          124,
+          183,
+          169
+        ],
+        [
+          88,
+          163,
+          145,
+          202
+        ],
+        [
+          78,
+          196,
+          161,
+          230
+        ]
+      ],
+      [
+        [
+          82,
+          65,
+          158,
+          93
+        ],
+        [
+          93,
+          89,
+          129,
+          111
+        ],
+        [
+          90,
+          106,
+          156,
+          135
+        ]
+      ],
+      [
+        [
+          75,
+          112,
+          191,
+          154
+        ],
+        [
+          108,
+          146,
+          161,
+          180
+        ],
+        [
+          99,
+          176,
+          169,
+          206
+        ]
+      ],
+      [
+        [
+          76,
+          100,
+          180,
+          142
+        ],
+        [
+          100,
+          133,
+          152,
+          174
+        ],
+        [
+          92,
+          169,
+          165,
+          207
+        ]
+      ]
+    ],
+    "fur": [
+      [
+        48,
+        32,
+        112,
+        81
+      ],
+      [
+        81,
+        78,
+        167,
+        103
+      ],
+      [
+        68,
+        52,
+        134,
+        87
+      ],
+      [
+        157,
+        48,
+        204,
+        82
+      ],
+      [
+        102,
+        85,
+        191,
+        120
+      ],
+      [
+        138,
+        96,
+        202,
+        126
+      ],
+      [
+        113,
+        76,
+        227,
+        146
+      ],
+      [
+        55,
+        125,
+        123,
+        188
+      ]
+    ],
+    "hair": {
+      "0": [
+        60,
+        0,
+        189,
+        39
+      ],
+      "1": [
+        50,
+        1,
+        181,
+        39
+      ],
+      "4": [
+        44,
+        13,
+        194,
+        91
+      ],
+      "5": [
+        76,
+        14,
+        154,
+        45
+      ],
+      "6": [
+        52,
+        12,
+        181,
+        82
+      ],
+      "7": [
+        66,
+        13,
+        188,
+        72
+      ]
+    }
+  },
+  "images": [
+    {
+      "id": "face_M001227",
+      "group": "face",
+      "input_sha256": "3bbbf6703a4af0ba634b07ccaadde6b86bbbab91a90fa141433ae6801f147890",
+      "stage2": {
+        "ops": 1493,
+        "points": 14916,
+        "mae": 4.421,
+        "psnr": 29.325,
+        "ssim": 0.89851,
+        "light_mae": 0.7275,
+        "texture_mae": 4.1226,
+        "eyes": 0.87446,
+        "nose": 0.93696,
+        "mouth": 0.88107,
+        "hair": 0.81198
+      },
+      "equal": {
+        "ops": 1493,
+        "points": 25975,
+        "mae": 3.778,
+        "psnr": 32.534,
+        "ssim": 0.91674,
+        "light_mae": 0.4626,
+        "texture_mae": 3.4281,
+        "eyes": 0.90638,
+        "nose": 0.91909,
+        "mouth": 0.91854,
+        "hair": 0.86613
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 44717,
+        "mae": 2.173,
+        "psnr": 37.964,
+        "ssim": 0.96486,
+        "light_mae": 0.1501,
+        "texture_mae": 1.9941,
+        "eyes": 0.96883,
+        "nose": 0.97279,
+        "mouth": 0.9797,
+        "hair": 0.96343
+      },
+      "constant": {
+        "ops": 1493,
+        "points": 26177,
+        "mae": 4.395,
+        "psnr": 30.594,
+        "ssim": 0.89458,
+        "light_mae": 0.5056,
+        "texture_mae": 4.0536,
+        "eyes": 0.88323,
+        "nose": 0.92084,
+        "mouth": 0.91568,
+        "hair": 0.77734
+      }
+    },
+    {
+      "id": "face_L000577",
+      "group": "face",
+      "input_sha256": "eab64f9ec30badaf1beff0889a09af5984740ab37e25b2cfc1d0f9e183a9b674",
+      "stage2": {
+        "ops": 1387,
+        "points": 13324,
+        "mae": 2.802,
+        "psnr": 32.752,
+        "ssim": 0.9249,
+        "light_mae": 0.5778,
+        "texture_mae": 2.6245,
+        "eyes": 0.90447,
+        "nose": 0.91849,
+        "mouth": 0.9068,
+        "hair": 0.8413
+      },
+      "equal": {
+        "ops": 1387,
+        "points": 23998,
+        "mae": 2.236,
+        "psnr": 37.341,
+        "ssim": 0.94373,
+        "light_mae": 0.287,
+        "texture_mae": 2.0233,
+        "eyes": 0.92933,
+        "nose": 0.92078,
+        "mouth": 0.9434,
+        "hair": 0.90029
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 43269,
+        "mae": 1.438,
+        "psnr": 41.72,
+        "ssim": 0.9712,
+        "light_mae": 0.1171,
+        "texture_mae": 1.3137,
+        "eyes": 0.97748,
+        "nose": 0.97334,
+        "mouth": 0.97736,
+        "hair": 0.96564
+      },
+      "constant": {
+        "ops": 1387,
+        "points": 23459,
+        "mae": 2.658,
+        "psnr": 35.142,
+        "ssim": 0.92719,
+        "light_mae": 0.3396,
+        "texture_mae": 2.4147,
+        "eyes": 0.90269,
+        "nose": 0.89806,
+        "mouth": 0.90981,
+        "hair": 0.826
+      }
+    },
+    {
+      "id": "face_O000173",
+      "group": "face",
+      "input_sha256": "74c3f1edd28fdfd9bd5fec7757d774cf326cd8cee0b10a03957630ace37d81c3",
+      "stage2": {
+        "ops": 1482,
+        "points": 15282,
+        "mae": 6.04,
+        "psnr": 26.036,
+        "ssim": 0.87137,
+        "light_mae": 1.2821,
+        "texture_mae": 5.5851,
+        "eyes": 0.84118,
+        "nose": 0.85738,
+        "mouth": 0.82153
+      },
+      "equal": {
+        "ops": 1482,
+        "points": 25389,
+        "mae": 4.837,
+        "psnr": 30.424,
+        "ssim": 0.89543,
+        "light_mae": 0.6017,
+        "texture_mae": 4.1778,
+        "eyes": 0.89715,
+        "nose": 0.84292,
+        "mouth": 0.92754
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 44554,
+        "mae": 2.722,
+        "psnr": 35.705,
+        "ssim": 0.95777,
+        "light_mae": 0.1734,
+        "texture_mae": 2.3911,
+        "eyes": 0.96943,
+        "nose": 0.95249,
+        "mouth": 0.97361
+      },
+      "constant": {
+        "ops": 1482,
+        "points": 26060,
+        "mae": 5.796,
+        "psnr": 28.318,
+        "ssim": 0.86837,
+        "light_mae": 0.6691,
+        "texture_mae": 5.1083,
+        "eyes": 0.87785,
+        "nose": 0.80285,
+        "mouth": 0.89383
+      }
+    },
+    {
+      "id": "face_A000370",
+      "group": "face",
+      "input_sha256": "33808aca4bda9f4c74f661f6e6c07f51e86d9aac048a55be2127e9c0acc7dfe1",
+      "stage2": {
+        "ops": 1353,
+        "points": 13773,
+        "mae": 6.258,
+        "psnr": 24.646,
+        "ssim": 0.85658,
+        "light_mae": 1.3929,
+        "texture_mae": 6.015,
+        "eyes": 0.81255,
+        "nose": 0.89019,
+        "mouth": 0.85522
+      },
+      "equal": {
+        "ops": 1353,
+        "points": 23998,
+        "mae": 4.772,
+        "psnr": 29.598,
+        "ssim": 0.88467,
+        "light_mae": 0.5723,
+        "texture_mae": 4.4624,
+        "eyes": 0.83456,
+        "nose": 0.79329,
+        "mouth": 0.8906
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 44333,
+        "mae": 2.671,
+        "psnr": 35.782,
+        "ssim": 0.94476,
+        "light_mae": 0.178,
+        "texture_mae": 2.5376,
+        "eyes": 0.94061,
+        "nose": 0.92258,
+        "mouth": 0.96633
+      },
+      "constant": {
+        "ops": 1353,
+        "points": 23348,
+        "mae": 5.76,
+        "psnr": 27.111,
+        "ssim": 0.86706,
+        "light_mae": 0.8152,
+        "texture_mae": 5.3684,
+        "eyes": 0.79829,
+        "nose": 0.85227,
+        "mouth": 0.85778
+      }
+    },
+    {
+      "id": "face_S001145",
+      "group": "face",
+      "input_sha256": "e6035b235834905f82b513c27d105b004eaec1795b1661e0c5c7e7edc4a78040",
+      "stage2": {
+        "ops": 1518,
+        "points": 15786,
+        "mae": 4.81,
+        "psnr": 29.144,
+        "ssim": 0.87428,
+        "light_mae": 0.7719,
+        "texture_mae": 4.3246,
+        "eyes": 0.89132,
+        "nose": 0.90739,
+        "mouth": 0.89499,
+        "hair": 0.79251
+      },
+      "equal": {
+        "ops": 1518,
+        "points": 27524,
+        "mae": 4.128,
+        "psnr": 32.037,
+        "ssim": 0.89734,
+        "light_mae": 0.4417,
+        "texture_mae": 3.652,
+        "eyes": 0.90077,
+        "nose": 0.90518,
+        "mouth": 0.90703,
+        "hair": 0.868
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 47010,
+        "mae": 2.509,
+        "psnr": 36.831,
+        "ssim": 0.95465,
+        "light_mae": 0.1625,
+        "texture_mae": 2.2519,
+        "eyes": 0.95913,
+        "nose": 0.95646,
+        "mouth": 0.9703,
+        "hair": 0.95874
+      },
+      "constant": {
+        "ops": 1518,
+        "points": 28639,
+        "mae": 4.66,
+        "psnr": 30.539,
+        "ssim": 0.87171,
+        "light_mae": 0.4827,
+        "texture_mae": 4.1955,
+        "eyes": 0.87908,
+        "nose": 0.89241,
+        "mouth": 0.88544,
+        "hair": 0.80748
+      }
+    },
+    {
+      "id": "face_C001120",
+      "group": "face",
+      "input_sha256": "8f9050ea684bcf2de3f1b0f9809acef91e2e80bad3ed4ff0957fd421e269ee69",
+      "stage2": {
+        "ops": 1406,
+        "points": 14403,
+        "mae": 5.396,
+        "psnr": 26.615,
+        "ssim": 0.89558,
+        "light_mae": 1.2781,
+        "texture_mae": 5.1479,
+        "eyes": 0.89237,
+        "nose": 0.89852,
+        "mouth": 0.84769,
+        "hair": 0.8518
+      },
+      "equal": {
+        "ops": 1406,
+        "points": 23918,
+        "mae": 4.322,
+        "psnr": 31.192,
+        "ssim": 0.91246,
+        "light_mae": 0.6678,
+        "texture_mae": 3.8169,
+        "eyes": 0.92702,
+        "nose": 0.9158,
+        "mouth": 0.89375,
+        "hair": 0.89142
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 43733,
+        "mae": 2.249,
+        "psnr": 37.122,
+        "ssim": 0.96723,
+        "light_mae": 0.1845,
+        "texture_mae": 2.0561,
+        "eyes": 0.97673,
+        "nose": 0.97773,
+        "mouth": 0.97071,
+        "hair": 0.96232
+      },
+      "constant": {
+        "ops": 1406,
+        "points": 23106,
+        "mae": 5.135,
+        "psnr": 29.036,
+        "ssim": 0.89737,
+        "light_mae": 0.7725,
+        "texture_mae": 4.6371,
+        "eyes": 0.88173,
+        "nose": 0.86211,
+        "mouth": 0.83532,
+        "hair": 0.81521
+      }
+    },
+    {
+      "id": "face_F000450",
+      "group": "face",
+      "input_sha256": "2df275b6e6b5751ae6f099e3a15a96c8e40adc1387b47f4c4513b17b08195c92",
+      "stage2": {
+        "ops": 1403,
+        "points": 13708,
+        "mae": 3.246,
+        "psnr": 32.217,
+        "ssim": 0.89658,
+        "light_mae": 0.5662,
+        "texture_mae": 2.9707,
+        "eyes": 0.82892,
+        "nose": 0.89485,
+        "mouth": 0.8644,
+        "hair": 0.81013
+      },
+      "equal": {
+        "ops": 1403,
+        "points": 24638,
+        "mae": 2.631,
+        "psnr": 36.025,
+        "ssim": 0.92336,
+        "light_mae": 0.2831,
+        "texture_mae": 2.3278,
+        "eyes": 0.91889,
+        "nose": 0.91603,
+        "mouth": 0.9222,
+        "hair": 0.84891
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 42657,
+        "mae": 1.672,
+        "psnr": 40.43,
+        "ssim": 0.96476,
+        "light_mae": 0.1204,
+        "texture_mae": 1.4923,
+        "eyes": 0.97325,
+        "nose": 0.96724,
+        "mouth": 0.97062,
+        "hair": 0.94232
+      },
+      "constant": {
+        "ops": 1403,
+        "points": 23439,
+        "mae": 3.105,
+        "psnr": 33.965,
+        "ssim": 0.89783,
+        "light_mae": 0.326,
+        "texture_mae": 2.7721,
+        "eyes": 0.86927,
+        "nose": 0.87287,
+        "mouth": 0.89513,
+        "hair": 0.79182
+      }
+    },
+    {
+      "id": "face_R000608",
+      "group": "face",
+      "input_sha256": "c283813b25f3102b942ca15f8e98273ffd32f4e39ea7a2100f9c2b517705551e",
+      "stage2": {
+        "ops": 1471,
+        "points": 14956,
+        "mae": 3.866,
+        "psnr": 31.393,
+        "ssim": 0.88409,
+        "light_mae": 0.603,
+        "texture_mae": 3.3869,
+        "eyes": 0.85391,
+        "nose": 0.90435,
+        "mouth": 0.86913,
+        "hair": 0.82993
+      },
+      "equal": {
+        "ops": 1471,
+        "points": 26198,
+        "mae": 3.406,
+        "psnr": 34.254,
+        "ssim": 0.90039,
+        "light_mae": 0.3953,
+        "texture_mae": 2.8933,
+        "eyes": 0.93391,
+        "nose": 0.91774,
+        "mouth": 0.93703,
+        "hair": 0.85656
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 46221,
+        "mae": 2.104,
+        "psnr": 38.711,
+        "ssim": 0.95458,
+        "light_mae": 0.1353,
+        "texture_mae": 1.8597,
+        "eyes": 0.98067,
+        "nose": 0.97523,
+        "mouth": 0.97568,
+        "hair": 0.93093
+      },
+      "constant": {
+        "ops": 1471,
+        "points": 26099,
+        "mae": 3.895,
+        "psnr": 32.534,
+        "ssim": 0.87822,
+        "light_mae": 0.4461,
+        "texture_mae": 3.3609,
+        "eyes": 0.90686,
+        "nose": 0.8906,
+        "mouth": 0.91385,
+        "hair": 0.8207
+      }
+    },
+    {
+      "id": "fur_0854",
+      "group": "fur",
+      "input_sha256": "c665bb9764b8ff9c1ea7236af37801a312613a9559faffb9dc86a3924b33ad7e",
+      "stage2": {
+        "ops": 1409,
+        "points": 14132,
+        "mae": 2.251,
+        "psnr": 36.674,
+        "ssim": 0.93394,
+        "light_mae": 0.4449,
+        "texture_mae": 2.1153,
+        "fur": 0.90123
+      },
+      "equal": {
+        "ops": 1409,
+        "points": 25922,
+        "mae": 1.974,
+        "psnr": 39.23,
+        "ssim": 0.94696,
+        "light_mae": 0.2809,
+        "texture_mae": 1.7698,
+        "fur": 0.90802
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 46268,
+        "mae": 1.114,
+        "psnr": 44.309,
+        "ssim": 0.97997,
+        "light_mae": 0.089,
+        "texture_mae": 0.9843,
+        "fur": 0.97321
+      },
+      "constant": {
+        "ops": 1409,
+        "points": 22454,
+        "mae": 2.191,
+        "psnr": 37.377,
+        "ssim": 0.93464,
+        "light_mae": 0.2754,
+        "texture_mae": 2.0156,
+        "fur": 0.86035
+      }
+    },
+    {
+      "id": "fur_0701",
+      "group": "fur",
+      "input_sha256": "7269028899f8b776a9e03f7858834efd692f6253e2a75b9a3162a82b0b0875f0",
+      "stage2": {
+        "ops": 1556,
+        "points": 18234,
+        "mae": 6.31,
+        "psnr": 28.154,
+        "ssim": 0.84188,
+        "light_mae": 1.0078,
+        "texture_mae": 6.0036,
+        "fur": 0.59874
+      },
+      "equal": {
+        "ops": 1556,
+        "points": 29833,
+        "mae": 6.183,
+        "psnr": 29.722,
+        "ssim": 0.8311,
+        "light_mae": 0.7797,
+        "texture_mae": 5.6967,
+        "fur": 0.8399
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 49253,
+        "mae": 3.71,
+        "psnr": 34.387,
+        "ssim": 0.92713,
+        "light_mae": 0.2413,
+        "texture_mae": 3.538,
+        "fur": 0.96976
+      },
+      "constant": {
+        "ops": 1556,
+        "points": 29665,
+        "mae": 6.33,
+        "psnr": 28.972,
+        "ssim": 0.83484,
+        "light_mae": 0.6215,
+        "texture_mae": 6.0074,
+        "fur": 0.73626
+      }
+    },
+    {
+      "id": "fur_0502",
+      "group": "fur",
+      "input_sha256": "79de6bdfb4b7d58de2d6728cb84ebb757c3684eb4749f893037fd7962726d8d4",
+      "stage2": {
+        "ops": 1500,
+        "points": 19467,
+        "mae": 15.223,
+        "psnr": 20.734,
+        "ssim": 0.69515,
+        "light_mae": 2.2729,
+        "texture_mae": 14.5012,
+        "fur": 0.79158
+      },
+      "equal": {
+        "ops": 1500,
+        "points": 31539,
+        "mae": 14.147,
+        "psnr": 22.323,
+        "ssim": 0.70468,
+        "light_mae": 1.4932,
+        "texture_mae": 13.4413,
+        "fur": 0.7264
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 53568,
+        "mae": 8.418,
+        "psnr": 27.252,
+        "ssim": 0.88177,
+        "light_mae": 0.445,
+        "texture_mae": 8.147,
+        "fur": 0.88236
+      },
+      "constant": {
+        "ops": 1500,
+        "points": 30802,
+        "mae": 14.808,
+        "psnr": 21.636,
+        "ssim": 0.69752,
+        "light_mae": 1.538,
+        "texture_mae": 14.1378,
+        "fur": 0.70056
+      }
+    },
+    {
+      "id": "fur_0291",
+      "group": "fur",
+      "input_sha256": "9d43aacaab973f17b787541d4e4899e933e3d82e9c228061015ff79bb6d93d88",
+      "stage2": {
+        "ops": 1472,
+        "points": 17388,
+        "mae": 5.638,
+        "psnr": 29.415,
+        "ssim": 0.77745,
+        "light_mae": 0.8072,
+        "texture_mae": 5.3903,
+        "fur": 0.68355
+      },
+      "equal": {
+        "ops": 1472,
+        "points": 28143,
+        "mae": 5.234,
+        "psnr": 31.177,
+        "ssim": 0.78432,
+        "light_mae": 0.4857,
+        "texture_mae": 4.9574,
+        "fur": 0.7582
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 47997,
+        "mae": 3.568,
+        "psnr": 34.775,
+        "ssim": 0.89301,
+        "light_mae": 0.2029,
+        "texture_mae": 3.4631,
+        "fur": 0.93109
+      },
+      "constant": {
+        "ops": 1472,
+        "points": 27522,
+        "mae": 5.398,
+        "psnr": 30.576,
+        "ssim": 0.77573,
+        "light_mae": 0.4377,
+        "texture_mae": 5.1798,
+        "fur": 0.73548
+      }
+    },
+    {
+      "id": "fur_0889",
+      "group": "fur",
+      "input_sha256": "0ff49e517b1512734b7163204d507ec0996e8c8662b51537a41ac6863d399caa",
+      "stage2": {
+        "ops": 1464,
+        "points": 15577,
+        "mae": 3.973,
+        "psnr": 31.35,
+        "ssim": 0.89891,
+        "light_mae": 0.691,
+        "texture_mae": 3.8683,
+        "fur": 0.72542
+      },
+      "equal": {
+        "ops": 1464,
+        "points": 26148,
+        "mae": 3.797,
+        "psnr": 33.524,
+        "ssim": 0.90009,
+        "light_mae": 0.5885,
+        "texture_mae": 3.5595,
+        "fur": 0.83513
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 45296,
+        "mae": 1.974,
+        "psnr": 39.347,
+        "ssim": 0.96531,
+        "light_mae": 0.1666,
+        "texture_mae": 1.9621,
+        "fur": 0.94835
+      },
+      "constant": {
+        "ops": 1464,
+        "points": 25492,
+        "mae": 4.034,
+        "psnr": 32.041,
+        "ssim": 0.89274,
+        "light_mae": 0.4889,
+        "texture_mae": 3.8914,
+        "fur": 0.72911
+      }
+    },
+    {
+      "id": "fur_0675",
+      "group": "fur",
+      "input_sha256": "f990279ae8c8487b8948b7ded03c5389ab647a8388c4f1d19f6a934fad4237af",
+      "stage2": {
+        "ops": 1598,
+        "points": 19945,
+        "mae": 9.197,
+        "psnr": 24.894,
+        "ssim": 0.82822,
+        "light_mae": 1.7769,
+        "texture_mae": 8.6624,
+        "fur": 0.8094
+      },
+      "equal": {
+        "ops": 1598,
+        "points": 31592,
+        "mae": 8.634,
+        "psnr": 26.709,
+        "ssim": 0.83094,
+        "light_mae": 0.9789,
+        "texture_mae": 8.1038,
+        "fur": 0.80268
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 50955,
+        "mae": 5.132,
+        "psnr": 31.505,
+        "ssim": 0.9244,
+        "light_mae": 0.3108,
+        "texture_mae": 4.9532,
+        "fur": 0.92294
+      },
+      "constant": {
+        "ops": 1598,
+        "points": 30897,
+        "mae": 9.425,
+        "psnr": 25.721,
+        "ssim": 0.81847,
+        "light_mae": 1.113,
+        "texture_mae": 8.8863,
+        "fur": 0.77843
+      }
+    },
+    {
+      "id": "fur_0719",
+      "group": "fur",
+      "input_sha256": "e6693c5412e018ec5f1a5bb7e2cf8841f274ce7ec4328d3b05b0982e59e27a34",
+      "stage2": {
+        "ops": 1490,
+        "points": 16358,
+        "mae": 4.627,
+        "psnr": 30.973,
+        "ssim": 0.85526,
+        "light_mae": 0.7782,
+        "texture_mae": 4.1908,
+        "fur": 0.83157
+      },
+      "equal": {
+        "ops": 1490,
+        "points": 27989,
+        "mae": 4.603,
+        "psnr": 32.373,
+        "ssim": 0.84482,
+        "light_mae": 0.6117,
+        "texture_mae": 3.9584,
+        "fur": 0.77547
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 47196,
+        "mae": 2.72,
+        "psnr": 36.952,
+        "ssim": 0.93854,
+        "light_mae": 0.2093,
+        "texture_mae": 2.4143,
+        "fur": 0.9094
+      },
+      "constant": {
+        "ops": 1490,
+        "points": 26782,
+        "mae": 4.746,
+        "psnr": 31.566,
+        "ssim": 0.84169,
+        "light_mae": 0.4896,
+        "texture_mae": 4.256,
+        "fur": 0.79652
+      }
+    },
+    {
+      "id": "fur_0704",
+      "group": "fur",
+      "input_sha256": "e93b0a68aa56dd8f3f2e63b490d3c61bfac2b778c0e09ab1a3e2f6df1b193b5c",
+      "stage2": {
+        "ops": 1451,
+        "points": 16369,
+        "mae": 4.76,
+        "psnr": 31.051,
+        "ssim": 0.84305,
+        "light_mae": 0.6801,
+        "texture_mae": 4.1018,
+        "fur": 0.88534
+      },
+      "equal": {
+        "ops": 1451,
+        "points": 29701,
+        "mae": 4.448,
+        "psnr": 32.635,
+        "ssim": 0.85327,
+        "light_mae": 0.459,
+        "texture_mae": 3.785,
+        "fur": 0.89001
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 48825,
+        "mae": 3.025,
+        "psnr": 36.081,
+        "ssim": 0.92214,
+        "light_mae": 0.1503,
+        "texture_mae": 2.4864,
+        "fur": 0.94756
+      },
+      "constant": {
+        "ops": 1451,
+        "points": 27558,
+        "mae": 4.653,
+        "psnr": 31.943,
+        "ssim": 0.8414,
+        "light_mae": 0.4094,
+        "texture_mae": 4.0041,
+        "fur": 0.88369
+      }
+    },
+    {
+      "id": "coffee",
+      "group": "legacy",
+      "input_sha256": "ed76d8a096234720bab84b476d1640da817e06813d2a93695c4bebd61cbe10c4",
+      "stage2": {
+        "ops": 1444,
+        "points": 14578,
+        "mae": 5.194,
+        "psnr": 26.856,
+        "ssim": 0.86387,
+        "light_mae": 1.0681,
+        "texture_mae": 5.0276
+      },
+      "equal": {
+        "ops": 1444,
+        "points": 27225,
+        "mae": 4.244,
+        "psnr": 30.976,
+        "ssim": 0.89126,
+        "light_mae": 0.5337,
+        "texture_mae": 3.9588
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 47297,
+        "mae": 2.499,
+        "psnr": 36.081,
+        "ssim": 0.95128,
+        "light_mae": 0.1728,
+        "texture_mae": 2.3587
+      },
+      "constant": {
+        "ops": 1444,
+        "points": 25602,
+        "mae": 5.162,
+        "psnr": 28.673,
+        "ssim": 0.86105,
+        "light_mae": 0.726,
+        "texture_mae": 4.8022
+      }
+    },
+    {
+      "id": "chelsea",
+      "group": "legacy",
+      "input_sha256": "34dd3ca5ca2ccf23024a22092bcd4e61b6fa1a430d92f4025500fb48d1b38264",
+      "stage2": {
+        "ops": 1579,
+        "points": 18266,
+        "mae": 5.568,
+        "psnr": 30.177,
+        "ssim": 0.83484,
+        "light_mae": 0.8469,
+        "texture_mae": 5.2536
+      },
+      "equal": {
+        "ops": 1579,
+        "points": 31499,
+        "mae": 5.539,
+        "psnr": 30.913,
+        "ssim": 0.83321,
+        "light_mae": 0.6189,
+        "texture_mae": 5.1505
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 50756,
+        "mae": 3.445,
+        "psnr": 35.075,
+        "ssim": 0.92974,
+        "light_mae": 0.2215,
+        "texture_mae": 3.2664
+      },
+      "constant": {
+        "ops": 1579,
+        "points": 29966,
+        "mae": 5.816,
+        "psnr": 30.16,
+        "ssim": 0.81902,
+        "light_mae": 0.5681,
+        "texture_mae": 5.5227
+      }
+    },
+    {
+      "id": "astronaut",
+      "group": "legacy",
+      "input_sha256": "35104b000dbc1b242d19203de6c8be1077cafe367723a8bca39e7f21657d9122",
+      "stage2": {
+        "ops": 1468,
+        "points": 15802,
+        "mae": 7.983,
+        "psnr": 23.567,
+        "ssim": 0.85472,
+        "light_mae": 1.9341,
+        "texture_mae": 7.6734
+      },
+      "equal": {
+        "ops": 1468,
+        "points": 26182,
+        "mae": 6.845,
+        "psnr": 27.379,
+        "ssim": 0.86837,
+        "light_mae": 1.1263,
+        "texture_mae": 6.1558
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 44652,
+        "mae": 3.481,
+        "psnr": 33.423,
+        "ssim": 0.95372,
+        "light_mae": 0.3141,
+        "texture_mae": 3.2492
+      },
+      "constant": {
+        "ops": 1468,
+        "points": 25499,
+        "mae": 8.148,
+        "psnr": 25.527,
+        "ssim": 0.84113,
+        "light_mae": 1.3705,
+        "texture_mae": 7.3945
+      }
+    },
+    {
+      "id": "brick",
+      "group": "texture",
+      "input_sha256": "c6c455db838960a2ca63f8dd3ec7370f768482b040e78829db83795f559cd27f",
+      "stage2": {
+        "ops": 1487,
+        "points": 15383,
+        "mae": 4.991,
+        "psnr": 28.489,
+        "ssim": 0.90812,
+        "light_mae": 0.977,
+        "texture_mae": 4.9562
+      },
+      "equal": {
+        "ops": 1487,
+        "points": 19624,
+        "mae": 4.306,
+        "psnr": 31.087,
+        "ssim": 0.92888,
+        "light_mae": 0.5278,
+        "texture_mae": 4.1763
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 39867,
+        "mae": 1.919,
+        "psnr": 38.729,
+        "ssim": 0.9781,
+        "light_mae": 0.2023,
+        "texture_mae": 1.9187
+      },
+      "constant": {
+        "ops": 1487,
+        "points": 19750,
+        "mae": 5.004,
+        "psnr": 29.915,
+        "ssim": 0.91302,
+        "light_mae": 0.5458,
+        "texture_mae": 4.878
+      }
+    },
+    {
+      "id": "grass",
+      "group": "texture",
+      "input_sha256": "7ae9bcc61d6418c8c9a25dcbd1dbe1e3554415065800414e8dacfc455a714163",
+      "stage2": {
+        "ops": 1466,
+        "points": 23535,
+        "mae": 19.089,
+        "psnr": 19.925,
+        "ssim": 0.53334,
+        "light_mae": 2.7049,
+        "texture_mae": 18.5144
+      },
+      "equal": {
+        "ops": 1466,
+        "points": 32173,
+        "mae": 17.832,
+        "psnr": 20.889,
+        "ssim": 0.60501,
+        "light_mae": 1.5811,
+        "texture_mae": 17.4526
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 56552,
+        "mae": 10.973,
+        "psnr": 25.201,
+        "ssim": 0.87677,
+        "light_mae": 0.6144,
+        "texture_mae": 10.906
+      },
+      "constant": {
+        "ops": 1466,
+        "points": 30873,
+        "mae": 18.726,
+        "psnr": 20.44,
+        "ssim": 0.55772,
+        "light_mae": 1.6828,
+        "texture_mae": 18.276
+      }
+    },
+    {
+      "id": "gravel",
+      "group": "texture",
+      "input_sha256": "b0e27c185d122df50d8f31f745b7736cc9095e97a07fad9385b31ae1cf35a790",
+      "stage2": {
+        "ops": 1578,
+        "points": 23760,
+        "mae": 16.864,
+        "psnr": 20.697,
+        "ssim": 0.68353,
+        "light_mae": 2.6423,
+        "texture_mae": 16.297
+      },
+      "equal": {
+        "ops": 1578,
+        "points": 32367,
+        "mae": 16.534,
+        "psnr": 21.435,
+        "ssim": 0.71643,
+        "light_mae": 1.737,
+        "texture_mae": 16.0098
+      },
+      "stage3": {
+        "ops": 5200,
+        "points": 55382,
+        "mae": 9.302,
+        "psnr": 26.568,
+        "ssim": 0.92245,
+        "light_mae": 0.5453,
+        "texture_mae": 9.2436
+      },
+      "constant": {
+        "ops": 1578,
+        "points": 30765,
+        "mae": 17.379,
+        "psnr": 20.963,
+        "ssim": 0.68145,
+        "light_mae": 1.9274,
+        "texture_mae": 16.7575
+      }
+    }
+  ]
+}

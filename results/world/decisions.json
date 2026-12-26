@@ -1,0 +1,26 @@
+{
+  "sixth-5200": {
+    "groups": 9360,
+    "changed_first": 3601,
+    "strokes": 37360,
+    "moved": 7936,
+    "reshaped": 17971,
+    "ssim_wins_against_fifth": 8
+  },
+  "sixth-21000": {
+    "groups": 39984,
+    "changed_first": 16280,
+    "strokes": 159800,
+    "moved": 42419,
+    "reshaped": 74689,
+    "ssim_wins_against_fifth": 8
+  },
+  "greedy-5200": {
+    "groups": 9360,
+    "changed_first": 0,
+    "strokes": 37360,
+    "moved": 7855,
+    "reshaped": 17852,
+    "ssim_wins_against_fifth": 8
+  }
+}

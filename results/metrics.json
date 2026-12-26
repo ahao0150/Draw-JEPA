@@ -1,0 +1,105 @@
+{
+  "summary": {
+    "step": 2500,
+    "sha256": "7e102c9289db5868d474424f53bfb459242798a641e4ba0a9ab9bbc484c2b6f7",
+    "mean_iou": 0.938118,
+    "mean_rgb_mae": 10.620999999999999,
+    "true": 51,
+    "predicted": 57,
+    "matched": 42,
+    "stroke_F1": 0.7777777777777778,
+    "count_exact": 6
+  },
+  "images": [
+    {
+      "id": "001",
+      "name": "火箭",
+      "strokes": 5,
+      "iou": 0.92218,
+      "predicted": 5,
+      "matched": 5,
+      "rgb_mae_on_union": 12.76
+    },
+    {
+      "id": "002",
+      "name": "仙人掌",
+      "strokes": 4,
+      "iou": 0.93139,
+      "predicted": 4,
+      "matched": 4,
+      "rgb_mae_on_union": 9.96
+    },
+    {
+      "id": "003",
+      "name": "自行车",
+      "strokes": 6,
+      "iou": 0.9584,
+      "predicted": 6,
+      "matched": 5,
+      "rgb_mae_on_union": 7.24
+    },
+    {
+      "id": "004",
+      "name": "小猫",
+      "strokes": 8,
+      "iou": 0.9358,
+      "predicted": 7,
+      "matched": 6,
+      "rgb_mae_on_union": 12.12
+    },
+    {
+      "id": "005",
+      "name": "钻石",
+      "strokes": 4,
+      "iou": 0.96059,
+      "predicted": 6,
+      "matched": 1,
+      "rgb_mae_on_union": 7.12
+    },
+    {
+      "id": "006",
+      "name": "鲸鱼",
+      "strokes": 6,
+      "iou": 0.92785,
+      "predicted": 6,
+      "matched": 6,
+      "rgb_mae_on_union": 11.53
+    },
+    {
+      "id": "007",
+      "name": "纸飞机",
+      "strokes": 2,
+      "iou": 0.9399,
+      "predicted": 3,
+      "matched": 2,
+      "rgb_mae_on_union": 10.18
+    },
+    {
+      "id": "008",
+      "name": "向日葵",
+      "strokes": 5,
+      "iou": 0.92906,
+      "predicted": 9,
+      "matched": 2,
+      "rgb_mae_on_union": 14.47
+    },
+    {
+      "id": "009",
+      "name": "礼物",
+      "strokes": 5,
+      "iou": 0.92265,
+      "predicted": 5,
+      "matched": 5,
+      "rgb_mae_on_union": 14.13
+    },
+    {
+      "id": "010",
+      "name": "帆布鞋",
+      "strokes": 6,
+      "iou": 0.95336,
+      "predicted": 6,
+      "matched": 6,
+      "rgb_mae_on_union": 6.7
+    }
+  ]
+}

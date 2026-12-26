@@ -1,0 +1,8 @@
+{
+  "windows": 384,
+  "valid": 384,
+  "actions_per_window": 35836,
+  "closed_form_error": 4.76837158203125e-07,
+  "selected_fraction": 0.9640977973661696,
+  "uniform_expected_fraction": 0.07081547690904699
+}

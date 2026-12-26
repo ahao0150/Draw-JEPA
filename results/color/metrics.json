@@ -1,0 +1,176 @@
+{
+  "summary": {
+    "step": 3200,
+    "sha256": "25040eb395d7aa0a3c57fb260ec191807a35f6f10c1c7657fdf18223efc8e89b",
+    "mae": 1.9425,
+    "flat_mae": 15.1712,
+    "psnr": 34.1194,
+    "flat_psnr": 21.0988,
+    "ssim": 0.97281,
+    "flat_ssim": 0.88297,
+    "ops": 163.0,
+    "gradients": 58.7
+  },
+  "images": [
+    {
+      "id": "001",
+      "name": "热气球",
+      "seed": 93100,
+      "strokes": 113,
+      "mae": 1.47,
+      "psnr": 34.823,
+      "ssim": 0.977,
+      "flat": {
+        "mae": 14.237,
+        "psnr": 20.266,
+        "ssim": 0.9067
+      },
+      "ops": 189,
+      "gradients": 71
+    },
+    {
+      "id": "002",
+      "name": "山湖",
+      "seed": 93101,
+      "strokes": 96,
+      "mae": 1.191,
+      "psnr": 35.683,
+      "ssim": 0.98081,
+      "flat": {
+        "mae": 22.391,
+        "psnr": 17.939,
+        "ssim": 0.82743
+      },
+      "ops": 162,
+      "gradients": 47
+    },
+    {
+      "id": "003",
+      "name": "星港",
+      "seed": 93102,
+      "strokes": 201,
+      "mae": 1.801,
+      "psnr": 31.43,
+      "ssim": 0.9671,
+      "flat": {
+        "mae": 17.001,
+        "psnr": 20.553,
+        "ssim": 0.85554
+      },
+      "ops": 284,
+      "gradients": 127
+    },
+    {
+      "id": "004",
+      "name": "风沙",
+      "seed": 93103,
+      "strokes": 51,
+      "mae": 1.606,
+      "psnr": 35.836,
+      "ssim": 0.97377,
+      "flat": {
+        "mae": 10.994,
+        "psnr": 23.211,
+        "ssim": 0.93333
+      },
+      "ops": 88,
+      "gradients": 28
+    },
+    {
+      "id": "005",
+      "name": "行星",
+      "seed": 93104,
+      "strokes": 72,
+      "mae": 2.209,
+      "psnr": 35.591,
+      "ssim": 0.9843,
+      "flat": {
+        "mae": 15.183,
+        "psnr": 21.851,
+        "ssim": 0.91164
+      },
+      "ops": 73,
+      "gradients": 18
+    },
+    {
+      "id": "006",
+      "name": "花圃",
+      "seed": 93105,
+      "strokes": 106,
+      "mae": 2.073,
+      "psnr": 31.114,
+      "ssim": 0.96941,
+      "flat": {
+        "mae": 16.696,
+        "psnr": 20.281,
+        "ssim": 0.84794
+      },
+      "ops": 271,
+      "gradients": 120
+    },
+    {
+      "id": "007",
+      "name": "海底",
+      "seed": 93106,
+      "strokes": 72,
+      "mae": 1.209,
+      "psnr": 35.298,
+      "ssim": 0.98187,
+      "flat": {
+        "mae": 11.491,
+        "psnr": 23.656,
+        "ssim": 0.89652
+      },
+      "ops": 115,
+      "gradients": 49
+    },
+    {
+      "id": "008",
+      "name": "松林",
+      "seed": 93107,
+      "strokes": 101,
+      "mae": 1.411,
+      "psnr": 35.896,
+      "ssim": 0.98082,
+      "flat": {
+        "mae": 11.672,
+        "psnr": 21.639,
+        "ssim": 0.91318
+      },
+      "ops": 142,
+      "gradients": 42
+    },
+    {
+      "id": "009",
+      "name": "远航",
+      "seed": 93108,
+      "strokes": 96,
+      "mae": 0.902,
+      "psnr": 38.687,
+      "ssim": 0.98466,
+      "flat": {
+        "mae": 14.347,
+        "psnr": 20.838,
+        "ssim": 0.8969
+      },
+      "ops": 175,
+      "gradients": 53
+    },
+    {
+      "id": "010",
+      "name": "天文台",
+      "seed": 93109,
+      "strokes": 100,
+      "mae": 5.553,
+      "psnr": 26.836,
+      "ssim": 0.92839,
+      "flat": {
+        "mae": 17.7,
+        "psnr": 20.754,
+        "ssim": 0.84056
+      },
+      "ops": 131,
+      "gradients": 32
+    }
+  ]
+}
